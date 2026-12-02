@@ -1,0 +1,99 @@
+* NGSPICE file created from dff_out_load.ext - technology: scmos
+
+M1000 q ffcb ffs 0 nfet w=0.45u l=0.18u
++  ad=0.4698p pd=2.88u as=0.4698p ps=2.88u
+M1001 0 ffmb ffmf 0 nfet w=0.9u l=0.18u
++  ad=0.81p pd=3.6u as=0.81p ps=3.6u
+M1002 0 clk ffcb 0 nfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1003 vdd ffs ffsb vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1004 0 ffs ffsb 0 nfet w=0.9u l=0.18u
++  ad=0.81p pd=3.6u as=0.81p ps=3.6u
+M1005 d ffcb ffm 0 nfet w=1.35u l=0.18u
++  ad=1.215p pd=4.5u as=1.215p ps=4.5u
+M1006 d clk ffm vdd pfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1007 vdd ffsb q vdd pfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1008 0 q load 0 nfet w=0.9u l=0.18u
++  ad=0.81p pd=3.6u as=0.81p ps=3.6u
+M1009 ffmf clk ffm 0 nfet w=0.45u l=0.18u
++  ad=0.4698p pd=2.88u as=0.4698p ps=2.88u
+M1010 vdd clk ffcb vdd pfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1011 vdd q load vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1012 vdd ffm ffmb vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1013 q clk ffs vdd pfet w=0.9u l=0.18u
++  ad=0.81p pd=3.6u as=0.81p ps=3.6u
+M1014 0 ffsb q 0 nfet w=1.35u l=0.18u
++  ad=1.215p pd=4.5u as=1.215p ps=4.5u
+M1015 0 ffm ffmb 0 nfet w=0.9u l=0.18u
++  ad=0.81p pd=3.6u as=0.81p ps=3.6u
+M1016 ffmf ffcb ffm vdd pfet w=0.9u l=0.18u
++  ad=0.81p pd=3.6u as=0.81p ps=3.6u
+M1017 vdd ffmb ffmf vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1018 ffmf clk ffs 0 nfet w=1.35u l=0.18u
++  ad=1.215p pd=4.5u as=1.215p ps=4.5u
+M1019 ffmf ffcb ffs vdd pfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+C0 ffmb 0 0.19555f
+C1 clk ffmb 0.02099f
+C2 ffcb ffmb 0.02108f
+C3 ffmf vdd 0.25649f
+C4 q vdd 0.41688f
+C5 ffsb vdd 0.31037f
+C6 d 0 0.03652f
+C7 load vdd 0.07035f
+C8 ffm ffmf 0.06926f
+C9 ffs 0 0.19572f
+C10 clk d 0.01282f
+C11 ffcb d 0.14407f
+C12 clk ffs 0.14265f
+C13 ffcb ffs 0.21738f
+C14 clk 0 0.41693f
+C15 ffmf ffmb 0.14243f
+C16 ffcb 0 0.25074f
+C17 clk ffcb 0.24976f
+C18 ffm vdd 0.37355f
+C19 ffmf ffs 0.01154f
+C20 q ffs 0.01057f
+C21 ffsb ffs 0.25011f
+C22 ffmf 0 0.09138f
+C23 q 0 0.19723f
+C24 clk ffmf 0.19702f
+C25 ffmb vdd 0.30434f
+C26 ffsb 0 0.20604f
+C27 load 0 0.02216f
+C28 ffcb ffmf 0.19107f
+C29 q clk 0.01099f
+C30 q ffcb 0.12504f
+C31 clk ffsb 0.02099f
+C32 ffcb ffsb 0.0209f
+C33 ffm ffmb 0.22924f
+C34 d vdd 0.30823f
+C35 ffs vdd 0.37347f
+C36 ffm d 0.01156f
+C37 vdd 0 0.06411f
+C38 clk vdd 0.62573f
+C39 ffcb vdd 0.45057f
+C40 ffm 0 0.22574f
+C41 q ffsb 0.1302f
+C42 load q 0.12379f
+C43 ffm clk 0.17834f
+C44 ffm ffcb 0.19693f
+C45 q 0 3.35684f
+C46 d 0 1.87579f
+C47 clk 0 5.56389f
+C48 0 0 4.75464f
+C49 vdd 0 39.1437f
+C50 load 0 0.8083f ; **FLOATING
+C51 ffmf 0 3.31179f ; **FLOATING
+C52 ffs 0 4.79973f ; **FLOATING
+C53 ffmb 0 2.88771f ; **FLOATING
+C54 ffm 0 4.09415f ; **FLOATING
+C55 ffsb 0 3.48875f ; **FLOATING
+C56 ffcb 0 4.88585f ; **FLOATING

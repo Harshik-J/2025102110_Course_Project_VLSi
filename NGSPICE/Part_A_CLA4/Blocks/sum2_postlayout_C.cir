@@ -1,0 +1,57 @@
+* Run from this folder: ngspice -b sum2_postlayout_C.cir
+* Standalone selected block, inverter on each observed output
+.include "../../Models/TSMC_180nm.txt"
+.temp 27
+VDD vdd 0 1.8
+
+M1000 c2 p2 s2 vdd CMOSP w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1001 csb2 p2 s2 0 CMOSN w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1002 csb2 pb2 s2 vdd CMOSP w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1003 c2 pb2 s2 0 CMOSN w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+C0 p2 s2 0.16824f
+C1 p2 0 0.12582f
+C2 vdd p2 0.20664f
+C3 c2 s2 0.01896f
+C4 c2 0 0.21352f
+C5 vdd c2 0.13646f
+C6 csb2 pb2 0.02095f
+C7 p2 pb2 0.25344f
+C8 csb2 p2 0.10121f
+C9 c2 pb2 0.1194f
+C10 s2 0 0.06718f
+C11 csb2 c2 0.13681f
+C12 vdd s2 0.41012f
+C13 vdd 0 0.01528f
+C14 c2 p2 0.02604f
+C15 s2 pb2 0.18615f
+C16 pb2 0 0.12591f
+C17 vdd pb2 0.41495f
+C18 csb2 s2 0.00881f
+C19 csb2 0 0.04044f
+C20 csb2 vdd 0.09166f
+C21 csb2 0 1.122f
+C22 c2 0 1.02059f
+C23 s2 0 2.33366f
+C24 pb2 0 2.6024f
+C25 p2 0 2.67802f
+C26 0 0 2.05254f
+C27 vdd 0 11.8055f
+Mln0 load0 s2 0 0 CMOSN W=.9u L=.18u
+Mlp0 load0 s2 vdd vdd CMOSP W=1.8u L=.18u
+Vp2 p2 0 PWL(0n 0 0.2n 0 0.22n 0 3.2n 0 3.22n 1.8 6.2n 1.8 6.22n 0 9.2n 0 9.22n 1.8)
+Vpb2 pb2 0 PWL(0n 0 0.2n 0 0.22n 1.8 3.2n 1.8 3.22n 0 6.2n 0 6.22n 1.8 9.2n 1.8 9.22n 0)
+Vc2 c2 0 PWL(0n 0 0.2n 0 0.22n 0 3.2n 0 3.22n 0 6.2n 0 6.22n 1.8 9.2n 1.8 9.22n 1.8)
+Vcsb2 csb2 0 PWL(0n 0 0.2n 0 0.22n 1.8 3.2n 1.8 3.22n 1.8 6.2n 1.8 6.22n 0 9.2n 0 9.22n 0)
+.control
+set filetype=binary
+set curplottitle="Harshik-Jain-2025102110-Part-I-Q3-Q5-sum2_extracted_C"
+save v(p2) v(pb2) v(c2) v(csb2) v(s2)
+tran 2p 12n
+write sum2_postlayout_C.raw v(p2) v(pb2) v(c2) v(csb2) v(s2)
+quit
+.endc
+.end

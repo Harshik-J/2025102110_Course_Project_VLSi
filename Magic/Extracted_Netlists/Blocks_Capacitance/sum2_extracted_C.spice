@@ -1,0 +1,38 @@
+* NGSPICE file created from sum2.ext - technology: scmos
+
+M1000 c2 p2 s2 vdd pfet w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1001 csb2 p2 s2 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1002 csb2 pb2 s2 vdd pfet w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1003 c2 pb2 s2 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+C0 c2 pb2 0.1194f
+C1 pb2 s2 0.18615f
+C2 c2 p2 0.02604f
+C3 s2 p2 0.16824f
+C4 pb2 p2 0.25344f
+C5 0 vdd 0.01528f
+C6 0 csb2 0.04044f
+C7 vdd csb2 0.09166f
+C8 c2 0 0.21352f
+C9 c2 vdd 0.13646f
+C10 0 s2 0.06718f
+C11 vdd s2 0.41012f
+C12 c2 csb2 0.13681f
+C13 0 pb2 0.12591f
+C14 vdd pb2 0.41495f
+C15 s2 csb2 0.00881f
+C16 0 p2 0.12582f
+C17 vdd p2 0.20664f
+C18 pb2 csb2 0.02095f
+C19 c2 s2 0.01896f
+C20 csb2 p2 0.10121f
+C21 csb2 0 1.122f
+C22 c2 0 1.02059f
+C23 s2 0 2.33366f
+C24 pb2 0 2.6024f
+C25 p2 0 2.67802f
+C26 0 0 2.05254f
+C27 vdd 0 11.8055f

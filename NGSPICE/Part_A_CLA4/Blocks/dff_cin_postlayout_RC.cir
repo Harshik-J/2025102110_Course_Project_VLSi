@@ -1,0 +1,503 @@
+* Run from this folder: ngspice -b dff_cin_postlayout_RC.cir
+* Selected FF; standalone identical inverter load
+.include "../../Models/TSMC_180nm.txt"
+.temp 27
+.options reltol=1e-4
+.subckt FF d q clk vdd
+
+M1000 d.t1 clk.t4 ffm.t2 vdd CMOSP w=3.6u l=0.18u
++  ad=3.24p pd=9u as=3.24p ps=9u
+M1001 vdd ffsb.t3 q.t0 vdd CMOSP w=28.08u l=0.18u
++  ad=25.272p pd=57.96u as=25.272p ps=57.96u
+M1002 q.t2 ffcb.t2 ffs.t3 0 CMOSN w=0.45u l=0.18u
++  ad=0.4698p pd=2.88u as=0.4698p ps=2.88u
+M1003 0 ffmb.t2 ffmf.t1 0 CMOSN w=1.98u l=0.18u
++  ad=1.782p pd=5.76u as=1.782p ps=5.76u
+M1004 vdd clk.t5 ffcb.t0 vdd CMOSP w=10.8u l=0.18u
++  ad=9.72p pd=23.4u as=9.72p ps=23.4u
+M1005 0 clk.t2 ffcb.t1 0 CMOSN w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1006 vdd ffm.t5 ffmb.t0 vdd CMOSP w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1007 q.t1 clk.t3 ffs.t2 vdd CMOSP w=0.9u l=0.18u
++  ad=0.81p pd=3.6u as=0.81p ps=3.6u
+M1008 0 ffs.t4 ffsb.t1 0 CMOSN w=3.6u l=0.18u
++  ad=3.24p pd=9u as=3.24p ps=9u
+M1009 d.t0 ffcb.t3 ffm.t0 0 CMOSN w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1010 ffmf.t2 ffcb.t5 ffm.t1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.81p pd=3.6u as=0.81p ps=3.6u
+M1011 vdd ffmb.t3 ffmf.t5 vdd CMOSP w=4.05u l=0.18u
++  ad=3.645p pd=9.9u as=3.645p ps=9.9u
+M1012 ffmf.t3 clk.t1 ffm.t3 0 CMOSN w=0.45u l=0.18u
++  ad=0.4698p pd=2.88u as=0.4698p ps=2.88u
+M1013 ffmf.t0 ffcb.t4 ffs.t0 vdd CMOSP w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1014 0 ffsb.t2 q.t3 0 CMOSN w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1015 0 ffm.t4 ffmb.t1 0 CMOSN w=0.9u l=0.18u
++  ad=0.81p pd=3.6u as=0.81p ps=3.6u
+M1016 vdd ffs.t5 ffsb.t0 vdd CMOSP w=7.2u l=0.18u
++  ad=6.48p pd=16.2u as=6.48p ps=16.2u
+M1017 ffmf.t4 clk.t0 ffs.t1 0 CMOSN w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+C0 ffmf q 0.03044f
+C1 ffcb clk 0.69704f
+C2 ffm d 0.01199f
+C3 clk q 0.42015f
+C4 ffs vdd 0.43414f
+C5 ffcb d 0.14057f
+C6 ffsb clk 0.02013f
+C7 d q 0.01415f
+C8 ffs 0 0.24473f
+C9 ffcb ffm 0.20747f
+C10 ffmb vdd 0.3222f
+C11 ffm q 0.03044f
+C12 ffmb 0 0.21012f
+C13 ffcb q 0.15277f
+C14 vdd ffmf 0.25424f
+C15 ffcb ffsb 0.0203f
+C16 ffs ffmf 0.0426f
+C17 vdd clk 0.66048f
+C18 ffsb q 0.36231f
+C19 ffs clk 0.17902f
+C20 ffmf 0 0.07917f
+C21 clk 0 0.42435f
+C22 ffmb ffmf 0.22315f
+C23 vdd d 0.07783f
+C24 ffmb clk 0.02013f
+C25 d 0 0.02798f
+C26 ffm vdd 0.39278f
+C27 ffm 0 0.19542f
+C28 ffcb vdd 0.4643f
+C29 ffcb ffs 0.21217f
+C30 vdd q 0.20726f
+C31 ffmb ffm 0.27135f
+C32 ffmf clk 0.26745f
+C33 ffs q 0.03643f
+C34 ffcb 0 0.25274f
+C35 q 0 0.07701f
+C36 ffsb vdd 0.49336f
+C37 ffcb ffmb 0.0203f
+C38 ffs ffsb 0.34243f
+C39 ffmb q 0.0203f
+C40 ffsb 0 0.2639f
+C41 clk d 0.01336f
+C42 ffm ffmf 0.01087f
+C43 ffm clk 0.20455f
+C44 ffcb ffmf 0.04767f
+R0 d.n0 d.t0 23.9972
+R1 d.n0 d.t1 12.4066
+R2 d d.n0 10.7225
+R3 clk.n3 clk.t5 136.416
+R4 clk.n3 clk.t2 78.8482
+R5 clk.n0 clk.t3 77.7705
+R6 clk.n2 clk.t4 69.9896
+R7 clk.n1 clk.t1 64.4925
+R8 clk.n0 clk.t0 60.9934
+R9 clk.n4 clk.n3 10.6905
+R10 clk.n2 clk.n1 4.3525
+R11 clk.n1 clk.n0 1.2805
+R12 clk.n4 clk.n2 0.7685
+R13 clk clk.n4 0.0325
+R14 q.n0 q.t2 26.7472
+R15 q.n0 q.t1 23.9978
+R16 q.n2 q.n0 12.3225
+R17 q.n1 q.t0 12.2595
+R18 q.n1 q.t3 12.1173
+R19 q.n2 q.n1 10.6905
+R20 q q.n2 8.1285
+R21 ffm.n1 ffm.t4 65.8448
+R22 ffm.n1 ffm.t5 39.2131
+R23 ffm.n0 ffm.t3 27.5152
+R24 ffm.n3 ffm.t0 24.9572
+R25 ffm.n0 ffm.t1 23.2298
+R26 ffm.n2 ffm.n0 13.0745
+R27 ffm.n3 ffm.t2 11.4466
+R28 ffm.n2 ffm.n1 10.775
+R29 ffm.n4 ffm.n3 10.6905
+R30 ffm.n4 ffm.n2 1.4565
+R31 ffm ffm.n4 0.0325
+R32 ffmf.n1 ffmf.t3 27.9152
+R33 ffmf.n3 ffmf.t1 26.0272
+R34 ffmf.n1 ffmf.t2 22.8298
+R35 ffmf.n0 ffmf.t4 18.6508
+R36 ffmf.n2 ffmf.n0 12.1465
+R37 ffmf.n3 ffmf.t5 10.9302
+R38 ffmf.n2 ffmf.n1 10.8665
+R39 ffmf.n4 ffmf.n3 10.8665
+R40 ffmf.n0 ffmf.t0 10.7631
+R41 ffmf.n4 ffmf.n2 1.6325
+R42 ffmf ffmf.n4 0.0325
+R43 ffmb.n0 ffmb.t3 63.3476
+R44 ffmb.n0 ffmb.t2 43.2705
+R45 ffmb.n1 ffmb.t1 24.5218
+R46 ffmb.n1 ffmb.t0 23.7452
+R47 ffmb.n2 ffmb.n0 12.3287
+R48 ffmb.n2 ffmb.n1 10.6905
+R49 ffmb ffmb.n2 0.0325
+R50 ffs.n1 ffs.t5 96.8665
+R51 ffs.n1 ffs.t4 60.7012
+R52 ffs.n0 ffs.t3 27.9152
+R53 ffs.n0 ffs.t2 22.8298
+R54 ffs.n3 ffs.t1 18.6508
+R55 ffs.n2 ffs.n0 13.4425
+R56 ffs.n2 ffs.n1 11.1537
+R57 ffs.n4 ffs.n3 11.0585
+R58 ffs.n3 ffs.t0 10.7527
+R59 ffs.n4 ffs.n2 1.4565
+R60 ffs ffs.n4 0.0325
+R61 ffcb.n0 ffcb.t4 89.1416
+R62 ffcb.n1 ffcb.t5 74.2505
+R63 ffcb.n0 ffcb.t2 69.0365
+R64 ffcb.n2 ffcb.t3 51.6605
+R65 ffcb.n3 ffcb.t1 12.6019
+R66 ffcb.n3 ffcb.t0 11.4109
+R67 ffcb.n4 ffcb.n3 10.6905
+R68 ffcb.n2 ffcb.n1 3.3285
+R69 ffcb.n4 ffcb.n2 1.4565
+R70 ffcb.n1 ffcb.n0 1.2805
+R71 ffcb ffcb.n4 0.0325
+R72 ffsb.n0 ffsb.t3 321.026
+R73 ffsb.n0 ffsb.t2 117.853
+R74 ffsb.n1 ffsb.t1 13.6395
+R75 ffsb.n2 ffsb.n0 12.7131
+R76 ffsb.n2 ffsb.n1 11.2505
+R77 ffsb.n1 ffsb.t0 10.65
+R78 ffsb ffsb.n2 0.0325
+C45 d 0 1.51803f
+C46 clk 0 7.0294f
+C47 q 0 3.8636f
+C48 0 0 4.89517f
+C49 vdd 0 52.5123f
+C50 ffm 0 5.17335f ; **FLOATING
+C51 ffmf 0 4.81805f ; **FLOATING
+C52 ffmb 0 3.59327f ; **FLOATING
+C53 ffs 0 6.22063f ; **FLOATING
+C54 ffcb 0 5.51544f ; **FLOATING
+C55 ffsb 0 6.60692f ; **FLOATING
+C56 ffsb.t2 0 0.02969f ; **FLOATING
+C57 ffsb.t3 0 0.06843f ; **FLOATING
+C58 ffsb.n0 0 0.69566f ; **FLOATING
+C59 ffsb.t1 0 0.12737f ; **FLOATING
+C60 ffsb.t0 0 0.20393f ; **FLOATING
+C61 ffsb.n1 0 0.26877f ; **FLOATING
+C62 ffsb.n2 0 0.10757f ; **FLOATING
+C63 ffcb.t2 0 0.06552f ; **FLOATING
+C64 ffcb.t4 0 0.0519f ; **FLOATING
+C65 ffcb.n0 0 0.67094f ; **FLOATING
+C66 ffcb.t5 0 0.02351f ; **FLOATING
+C67 ffcb.n1 0 0.20567f ; **FLOATING
+C68 ffcb.t3 0 0.0657f ; **FLOATING
+C69 ffcb.n2 0 0.32298f ; **FLOATING
+C70 ffcb.t0 0 0.32047f ; **FLOATING
+C71 ffcb.t1 0 0.17448f ; **FLOATING
+C72 ffcb.n3 0 0.2659f ; **FLOATING
+C73 ffcb.n4 0 0.04726f ; **FLOATING
+C74 ffs.t3 0 0.0254f ; **FLOATING
+C75 ffs.t2 0 0.02323f ; **FLOATING
+C76 ffs.n0 0 0.24926f ; **FLOATING
+C77 ffs.t4 0 0.0236f ; **FLOATING
+C78 ffs.t5 0 0.02263f ; **FLOATING
+C79 ffs.n1 0 0.40752f ; **FLOATING
+C80 ffs.n2 0 0.19046f ; **FLOATING
+C81 ffs.t1 0 0.08571f ; **FLOATING
+C82 ffs.t0 0 0.15299f ; **FLOATING
+C83 ffs.n3 0 0.26267f ; **FLOATING
+C84 ffs.n4 0 0.04703f ; **FLOATING
+C85 ffmb.t2 0 0.03098f ; **FLOATING
+C86 ffmb.t3 0 0.02295f ; **FLOATING
+C87 ffmb.n0 0 0.49927f ; **FLOATING
+C88 ffmb.t0 0 0.06144f ; **FLOATING
+C89 ffmb.t1 0 0.04782f ; **FLOATING
+C90 ffmb.n1 0 0.29898f ; **FLOATING
+C91 ffmb.n2 0 0.12474f ; **FLOATING
+C92 ffmf.t4 0 0.05972f ; **FLOATING
+C93 ffmf.t0 0 0.10659f ; **FLOATING
+C94 ffmf.n0 0 0.17812f ; **FLOATING
+C95 ffmf.t3 0 0.01774f ; **FLOATING
+C96 ffmf.t2 0 0.01619f ; **FLOATING
+C97 ffmf.n1 0 0.15584f ; **FLOATING
+C98 ffmf.n2 0 0.09131f ; **FLOATING
+C99 ffmf.t1 0 0.04358f ; **FLOATING
+C100 ffmf.t5 0 0.07943f ; **FLOATING
+C101 ffmf.n3 0 0.16993f ; **FLOATING
+C102 ffmf.n4 0 0.03645f ; **FLOATING
+C103 ffm.t1 0 0.0256f ; **FLOATING
+C104 ffm.t3 0 0.0245f ; **FLOATING
+C105 ffm.n0 0 0.24553f ; **FLOATING
+C106 ffm.t4 0 0.01661f ; **FLOATING
+C107 ffm.t5 0 0.01493f ; **FLOATING
+C108 ffm.n1 0 0.33094f ; **FLOATING
+C109 ffm.n2 0 0.19873f ; **FLOATING
+C110 ffm.t2 0 0.11032f ; **FLOATING
+C111 ffm.t0 0 0.06007f ; **FLOATING
+C112 ffm.n3 0 0.24661f ; **FLOATING
+C113 ffm.n4 0 0.04997f ; **FLOATING
+C114 q.t1 0 0.0152f ; **FLOATING
+C115 q.t2 0 0.01091f ; **FLOATING
+C116 q.n0 0 0.12998f ; **FLOATING
+C117 q.t0 0 0.48468f ; **FLOATING
+C118 q.t3 0 0.15944f ; **FLOATING
+C119 q.n1 0 0.19729f ; **FLOATING
+C120 q.n2 0 0.20567f ; **FLOATING
+C121 clk.t3 0 0.05017f ; **FLOATING
+C122 clk.t0 0 0.0854f ; **FLOATING
+C123 clk.n0 0 0.74326f ; **FLOATING
+C124 clk.t1 0 0.06672f ; **FLOATING
+C125 clk.n1 0 0.49837f ; **FLOATING
+C126 clk.t4 0 0.0846f ; **FLOATING
+C127 clk.n2 0 0.53298f ; **FLOATING
+C128 clk.t5 0 0.0486f ; **FLOATING
+C129 clk.t2 0 0.03341f ; **FLOATING
+C130 clk.n3 0 0.72302f ; **FLOATING
+C131 clk.n4 0 0.0386f ; **FLOATING
+C132 d.t1 0 0.07936f ; **FLOATING
+C133 d.t0 0 0.03641f ; **FLOATING
+C134 d.n0 0 0.16577f ; **FLOATING
+Mln load q 0 0 CMOSN W=.9u L=.18u
+Mlp load q vdd vdd CMOSP W=1.8u L=.18u
+.ends FF
+VDD vdd 0 1.8
+Vclk clk 0 PWL(0 0 1n 0 1.02n 1.8 1.5n 1.8 1.52n 0 3n 0 3.02n 1.8 3.9n 1.8)
+X0 d0 q0 clk vdd FF
+Vd0 d0 0 PWL(0n 0 2.6n 0 2.62n 1.8)
+X1 d1 q1 clk vdd FF
+Vd1 d1 0 PWL(0n 0 3n 0 3.02n 1.8)
+X2 d2 q2 clk vdd FF
+Vd2 d2 0 PWL(0n 0 2.99n 0 3.01n 1.8)
+X3 d3 q3 clk vdd FF
+Vd3 d3 0 PWL(0n 0 2.98n 0 3n 1.8)
+X4 d4 q4 clk vdd FF
+Vd4 d4 0 PWL(0n 0 2.97n 0 2.99n 1.8)
+X5 d5 q5 clk vdd FF
+Vd5 d5 0 PWL(0n 0 2.96n 0 2.98n 1.8)
+X6 d6 q6 clk vdd FF
+Vd6 d6 0 PWL(0n 0 2.95n 0 2.97n 1.8)
+X7 d7 q7 clk vdd FF
+Vd7 d7 0 PWL(0n 0 2.94n 0 2.96n 1.8)
+X8 d8 q8 clk vdd FF
+Vd8 d8 0 PWL(0n 0 2.93n 0 2.95n 1.8)
+X9 d9 q9 clk vdd FF
+Vd9 d9 0 PWL(0n 0 2.92n 0 2.94n 1.8)
+X10 d10 q10 clk vdd FF
+Vd10 d10 0 PWL(0n 0 2.91n 0 2.93n 1.8)
+X11 d11 q11 clk vdd FF
+Vd11 d11 0 PWL(0n 0 2.9n 0 2.92n 1.8)
+X12 d12 q12 clk vdd FF
+Vd12 d12 0 PWL(0n 0 2.89n 0 2.91n 1.8)
+X13 d13 q13 clk vdd FF
+Vd13 d13 0 PWL(0n 0 2.88n 0 2.9n 1.8)
+X14 d14 q14 clk vdd FF
+Vd14 d14 0 PWL(0n 0 2.87n 0 2.89n 1.8)
+X15 d15 q15 clk vdd FF
+Vd15 d15 0 PWL(0n 0 2.86n 0 2.88n 1.8)
+X16 d16 q16 clk vdd FF
+Vd16 d16 0 PWL(0n 0 2.85n 0 2.87n 1.8)
+X17 d17 q17 clk vdd FF
+Vd17 d17 0 PWL(0n 0 2.84n 0 2.86n 1.8)
+X18 d18 q18 clk vdd FF
+Vd18 d18 0 PWL(0n 0 2.83n 0 2.85n 1.8)
+X19 d19 q19 clk vdd FF
+Vd19 d19 0 PWL(0n 0 2.82n 0 2.84n 1.8)
+X20 d20 q20 clk vdd FF
+Vd20 d20 0 PWL(0n 0 2.81n 0 2.83n 1.8)
+X21 d21 q21 clk vdd FF
+Vd21 d21 0 PWL(0n 0 2.8n 0 2.82n 1.8)
+X22 d22 q22 clk vdd FF
+Vd22 d22 0 PWL(0n 0 2.79n 0 2.81n 1.8)
+X23 d23 q23 clk vdd FF
+Vd23 d23 0 PWL(0n 0 2.78n 0 2.8n 1.8)
+X24 d24 q24 clk vdd FF
+Vd24 d24 0 PWL(0n 0 2.77n 0 2.79n 1.8)
+X25 d25 q25 clk vdd FF
+Vd25 d25 0 PWL(0n 0 2.76n 0 2.78n 1.8)
+X26 d26 q26 clk vdd FF
+Vd26 d26 0 PWL(0n 0 2.75n 0 2.77n 1.8)
+X27 d27 q27 clk vdd FF
+Vd27 d27 0 PWL(0n 0 2n 0 2.02n 1.8 2.95n 1.8 2.97n 0)
+X28 d28 q28 clk vdd FF
+Vd28 d28 0 PWL(0n 0 2n 0 2.02n 1.8 2.955n 1.8 2.975n 0)
+X29 d29 q29 clk vdd FF
+Vd29 d29 0 PWL(0n 0 2n 0 2.02n 1.8 2.96n 1.8 2.98n 0)
+X30 d30 q30 clk vdd FF
+Vd30 d30 0 PWL(0n 0 2n 0 2.02n 1.8 2.965n 1.8 2.985n 0)
+X31 d31 q31 clk vdd FF
+Vd31 d31 0 PWL(0n 0 2n 0 2.02n 1.8 2.97n 1.8 2.99n 0)
+X32 d32 q32 clk vdd FF
+Vd32 d32 0 PWL(0n 0 2n 0 2.02n 1.8 2.975n 1.8 2.995n 0)
+X33 d33 q33 clk vdd FF
+Vd33 d33 0 PWL(0n 0 2n 0 2.02n 1.8 2.98n 1.8 3n 0)
+X34 d34 q34 clk vdd FF
+Vd34 d34 0 PWL(0n 0 2n 0 2.02n 1.8 2.985n 1.8 3.005n 0)
+X35 d35 q35 clk vdd FF
+Vd35 d35 0 PWL(0n 0 2n 0 2.02n 1.8 2.99n 1.8 3.01n 0)
+X36 d36 q36 clk vdd FF
+Vd36 d36 0 PWL(0n 0 2n 0 2.02n 1.8 2.995n 1.8 3.015n 0)
+X37 d37 q37 clk vdd FF
+Vd37 d37 0 PWL(0n 0 2n 0 2.02n 1.8 3n 1.8 3.02n 0)
+X38 d38 q38 clk vdd FF
+Vd38 d38 0 PWL(0n 0 2n 0 2.02n 1.8 3.005n 1.8 3.025n 0)
+X39 d39 q39 clk vdd FF
+Vd39 d39 0 PWL(0n 0 2n 0 2.02n 1.8 3.01n 1.8 3.03n 0)
+X40 d40 q40 clk vdd FF
+Vd40 d40 0 PWL(0n 0 2n 0 2.02n 1.8 3.015n 1.8 3.035n 0)
+X41 d41 q41 clk vdd FF
+Vd41 d41 0 PWL(0n 0 2n 0 2.02n 1.8 3.02n 1.8 3.04n 0)
+X42 d42 q42 clk vdd FF
+Vd42 d42 0 PWL(0n 0 2n 0 2.02n 1.8 3.025n 1.8 3.045n 0)
+X43 d43 q43 clk vdd FF
+Vd43 d43 0 PWL(0n 0 2n 0 2.02n 1.8 3.03n 1.8 3.05n 0)
+X44 d44 q44 clk vdd FF
+Vd44 d44 0 PWL(0n 0 2n 0 2.02n 1.8 3.035n 1.8 3.055n 0)
+X45 d45 q45 clk vdd FF
+Vd45 d45 0 PWL(0n 0 2n 0 2.02n 1.8 3.04n 1.8 3.06n 0)
+X46 d46 q46 clk vdd FF
+Vd46 d46 0 PWL(0n 0 2n 0 2.02n 1.8 3.045n 1.8 3.065n 0)
+X47 d47 q47 clk vdd FF
+Vd47 d47 0 PWL(0n 0 2n 0 2.02n 1.8 3.05n 1.8 3.07n 0)
+X48 d48 q48 clk vdd FF
+Vd48 d48 0 PWL(0n 0 2n 0 2.02n 1.8 3.055n 1.8 3.075n 0)
+X49 d49 q49 clk vdd FF
+Vd49 d49 0 PWL(0n 0 2n 0 2.02n 1.8 3.06n 1.8 3.08n 0)
+X50 d50 q50 clk vdd FF
+Vd50 d50 0 PWL(0n 0 2n 0 2.02n 1.8 3.065n 1.8 3.085n 0)
+X51 d51 q51 clk vdd FF
+Vd51 d51 0 PWL(0n 0 2n 0 2.02n 1.8 3.07n 1.8 3.09n 0)
+X52 d52 q52 clk vdd FF
+Vd52 d52 0 PWL(0n 0 2n 0 2.02n 1.8 3.075n 1.8 3.095n 0)
+X53 d53 q53 clk vdd FF
+Vd53 d53 0 PWL(0n 0 2n 0 2.02n 1.8 3.08n 1.8 3.1n 0)
+X54 d54 q54 clk vdd FF
+Vd54 d54 0 PWL(0n 0 2n 0 2.02n 1.8 3.085n 1.8 3.105n 0)
+X55 d55 q55 clk vdd FF
+Vd55 d55 0 PWL(0n 0 2n 0 2.02n 1.8 3.09n 1.8 3.11n 0)
+X56 d56 q56 clk vdd FF
+Vd56 d56 0 PWL(0n 0 2n 0 2.02n 1.8 3.095n 1.8 3.115n 0)
+X57 d57 q57 clk vdd FF
+Vd57 d57 0 PWL(0n 0 2n 0 2.02n 1.8 3.1n 1.8 3.12n 0)
+X58 d58 q58 clk vdd FF
+Vd58 d58 0 PWL(0n 1.8 2.6n 1.8 2.62n 0)
+X59 d59 q59 clk vdd FF
+Vd59 d59 0 PWL(0n 1.8 3n 1.8 3.02n 0)
+X60 d60 q60 clk vdd FF
+Vd60 d60 0 PWL(0n 1.8 2.99n 1.8 3.01n 0)
+X61 d61 q61 clk vdd FF
+Vd61 d61 0 PWL(0n 1.8 2.98n 1.8 3n 0)
+X62 d62 q62 clk vdd FF
+Vd62 d62 0 PWL(0n 1.8 2.97n 1.8 2.99n 0)
+X63 d63 q63 clk vdd FF
+Vd63 d63 0 PWL(0n 1.8 2.96n 1.8 2.98n 0)
+X64 d64 q64 clk vdd FF
+Vd64 d64 0 PWL(0n 1.8 2.95n 1.8 2.97n 0)
+X65 d65 q65 clk vdd FF
+Vd65 d65 0 PWL(0n 1.8 2.94n 1.8 2.96n 0)
+X66 d66 q66 clk vdd FF
+Vd66 d66 0 PWL(0n 1.8 2.93n 1.8 2.95n 0)
+X67 d67 q67 clk vdd FF
+Vd67 d67 0 PWL(0n 1.8 2.92n 1.8 2.94n 0)
+X68 d68 q68 clk vdd FF
+Vd68 d68 0 PWL(0n 1.8 2.91n 1.8 2.93n 0)
+X69 d69 q69 clk vdd FF
+Vd69 d69 0 PWL(0n 1.8 2.9n 1.8 2.92n 0)
+X70 d70 q70 clk vdd FF
+Vd70 d70 0 PWL(0n 1.8 2.89n 1.8 2.91n 0)
+X71 d71 q71 clk vdd FF
+Vd71 d71 0 PWL(0n 1.8 2.88n 1.8 2.9n 0)
+X72 d72 q72 clk vdd FF
+Vd72 d72 0 PWL(0n 1.8 2.87n 1.8 2.89n 0)
+X73 d73 q73 clk vdd FF
+Vd73 d73 0 PWL(0n 1.8 2.86n 1.8 2.88n 0)
+X74 d74 q74 clk vdd FF
+Vd74 d74 0 PWL(0n 1.8 2.85n 1.8 2.87n 0)
+X75 d75 q75 clk vdd FF
+Vd75 d75 0 PWL(0n 1.8 2.84n 1.8 2.86n 0)
+X76 d76 q76 clk vdd FF
+Vd76 d76 0 PWL(0n 1.8 2.83n 1.8 2.85n 0)
+X77 d77 q77 clk vdd FF
+Vd77 d77 0 PWL(0n 1.8 2.82n 1.8 2.84n 0)
+X78 d78 q78 clk vdd FF
+Vd78 d78 0 PWL(0n 1.8 2.81n 1.8 2.83n 0)
+X79 d79 q79 clk vdd FF
+Vd79 d79 0 PWL(0n 1.8 2.8n 1.8 2.82n 0)
+X80 d80 q80 clk vdd FF
+Vd80 d80 0 PWL(0n 1.8 2.79n 1.8 2.81n 0)
+X81 d81 q81 clk vdd FF
+Vd81 d81 0 PWL(0n 1.8 2.78n 1.8 2.8n 0)
+X82 d82 q82 clk vdd FF
+Vd82 d82 0 PWL(0n 1.8 2.77n 1.8 2.79n 0)
+X83 d83 q83 clk vdd FF
+Vd83 d83 0 PWL(0n 1.8 2.76n 1.8 2.78n 0)
+X84 d84 q84 clk vdd FF
+Vd84 d84 0 PWL(0n 1.8 2.75n 1.8 2.77n 0)
+X85 d85 q85 clk vdd FF
+Vd85 d85 0 PWL(0n 1.8 2n 1.8 2.02n 0 2.95n 0 2.97n 1.8)
+X86 d86 q86 clk vdd FF
+Vd86 d86 0 PWL(0n 1.8 2n 1.8 2.02n 0 2.955n 0 2.975n 1.8)
+X87 d87 q87 clk vdd FF
+Vd87 d87 0 PWL(0n 1.8 2n 1.8 2.02n 0 2.96n 0 2.98n 1.8)
+X88 d88 q88 clk vdd FF
+Vd88 d88 0 PWL(0n 1.8 2n 1.8 2.02n 0 2.965n 0 2.985n 1.8)
+X89 d89 q89 clk vdd FF
+Vd89 d89 0 PWL(0n 1.8 2n 1.8 2.02n 0 2.97n 0 2.99n 1.8)
+X90 d90 q90 clk vdd FF
+Vd90 d90 0 PWL(0n 1.8 2n 1.8 2.02n 0 2.975n 0 2.995n 1.8)
+X91 d91 q91 clk vdd FF
+Vd91 d91 0 PWL(0n 1.8 2n 1.8 2.02n 0 2.98n 0 3n 1.8)
+X92 d92 q92 clk vdd FF
+Vd92 d92 0 PWL(0n 1.8 2n 1.8 2.02n 0 2.985n 0 3.005n 1.8)
+X93 d93 q93 clk vdd FF
+Vd93 d93 0 PWL(0n 1.8 2n 1.8 2.02n 0 2.99n 0 3.01n 1.8)
+X94 d94 q94 clk vdd FF
+Vd94 d94 0 PWL(0n 1.8 2n 1.8 2.02n 0 2.995n 0 3.015n 1.8)
+X95 d95 q95 clk vdd FF
+Vd95 d95 0 PWL(0n 1.8 2n 1.8 2.02n 0 3n 0 3.02n 1.8)
+X96 d96 q96 clk vdd FF
+Vd96 d96 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.005n 0 3.025n 1.8)
+X97 d97 q97 clk vdd FF
+Vd97 d97 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.01n 0 3.03n 1.8)
+X98 d98 q98 clk vdd FF
+Vd98 d98 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.015n 0 3.035n 1.8)
+X99 d99 q99 clk vdd FF
+Vd99 d99 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.02n 0 3.04n 1.8)
+X100 d100 q100 clk vdd FF
+Vd100 d100 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.025n 0 3.045n 1.8)
+X101 d101 q101 clk vdd FF
+Vd101 d101 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.03n 0 3.05n 1.8)
+X102 d102 q102 clk vdd FF
+Vd102 d102 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.035n 0 3.055n 1.8)
+X103 d103 q103 clk vdd FF
+Vd103 d103 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.04n 0 3.06n 1.8)
+X104 d104 q104 clk vdd FF
+Vd104 d104 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.045n 0 3.065n 1.8)
+X105 d105 q105 clk vdd FF
+Vd105 d105 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.05n 0 3.07n 1.8)
+X106 d106 q106 clk vdd FF
+Vd106 d106 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.055n 0 3.075n 1.8)
+X107 d107 q107 clk vdd FF
+Vd107 d107 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.06n 0 3.08n 1.8)
+X108 d108 q108 clk vdd FF
+Vd108 d108 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.065n 0 3.085n 1.8)
+X109 d109 q109 clk vdd FF
+Vd109 d109 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.07n 0 3.09n 1.8)
+X110 d110 q110 clk vdd FF
+Vd110 d110 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.075n 0 3.095n 1.8)
+X111 d111 q111 clk vdd FF
+Vd111 d111 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.08n 0 3.1n 1.8)
+X112 d112 q112 clk vdd FF
+Vd112 d112 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.085n 0 3.105n 1.8)
+X113 d113 q113 clk vdd FF
+Vd113 d113 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.09n 0 3.11n 1.8)
+X114 d114 q114 clk vdd FF
+Vd114 d114 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.095n 0 3.115n 1.8)
+X115 d115 q115 clk vdd FF
+Vd115 d115 0 PWL(0n 1.8 2n 1.8 2.02n 0 3.1n 0 3.12n 1.8)
+.control
+set filetype=binary
+set curplottitle="Harshik-Jain-2025102110-Part-I-Q4-dff_cin_rc"
+save v(clk) v(q0) v(q1) v(q2) v(q3) v(q4) v(q5) v(q6) v(q7) v(q8) v(q9) v(q10) v(q11) v(q12) v(q13) v(q14) v(q15) v(q16) v(q17) v(q18) v(q19) v(q20) v(q21) v(q22) v(q23) v(q24) v(q25) v(q26) v(q27) v(q28) v(q29) v(q30) v(q31) v(q32) v(q33) v(q34) v(q35) v(q36) v(q37) v(q38) v(q39) v(q40) v(q41) v(q42) v(q43) v(q44) v(q45) v(q46) v(q47) v(q48) v(q49) v(q50) v(q51) v(q52) v(q53) v(q54) v(q55) v(q56) v(q57) v(q58) v(q59) v(q60) v(q61) v(q62) v(q63) v(q64) v(q65) v(q66) v(q67) v(q68) v(q69) v(q70) v(q71) v(q72) v(q73) v(q74) v(q75) v(q76) v(q77) v(q78) v(q79) v(q80) v(q81) v(q82) v(q83) v(q84) v(q85) v(q86) v(q87) v(q88) v(q89) v(q90) v(q91) v(q92) v(q93) v(q94) v(q95) v(q96) v(q97) v(q98) v(q99) v(q100) v(q101) v(q102) v(q103) v(q104) v(q105) v(q106) v(q107) v(q108) v(q109) v(q110) v(q111) v(q112) v(q113) v(q114) v(q115)
+tran 1p 3.9n
+write dff_cin_postlayout_RC.raw v(clk) v(q0) v(q1) v(q2) v(q3) v(q4) v(q5) v(q6) v(q7) v(q8) v(q9) v(q10) v(q11) v(q12) v(q13) v(q14) v(q15) v(q16) v(q17) v(q18) v(q19) v(q20) v(q21) v(q22) v(q23) v(q24) v(q25) v(q26) v(q27) v(q28) v(q29) v(q30) v(q31) v(q32) v(q33) v(q34) v(q35) v(q36) v(q37) v(q38) v(q39) v(q40) v(q41) v(q42) v(q43) v(q44) v(q45) v(q46) v(q47) v(q48) v(q49) v(q50) v(q51) v(q52) v(q53) v(q54) v(q55) v(q56) v(q57) v(q58) v(q59) v(q60) v(q61) v(q62) v(q63) v(q64) v(q65) v(q66) v(q67) v(q68) v(q69) v(q70) v(q71) v(q72) v(q73) v(q74) v(q75) v(q76) v(q77) v(q78) v(q79) v(q80) v(q81) v(q82) v(q83) v(q84) v(q85) v(q86) v(q87) v(q88) v(q89) v(q90) v(q91) v(q92) v(q93) v(q94) v(q95) v(q96) v(q97) v(q98) v(q99) v(q100) v(q101) v(q102) v(q103) v(q104) v(q105) v(q106) v(q107) v(q108) v(q109) v(q110) v(q111) v(q112) v(q113) v(q114) v(q115)
+quit
+.endc
+.end

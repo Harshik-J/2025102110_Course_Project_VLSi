@@ -1,0 +1,46 @@
+* NGSPICE file created from carry_gate.ext - technology: scmos
+
+M1000 gate_x cin gate_nb 0 nfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1001 vdd mode mode_b vdd pfet w=3.6u l=0.18u
++  ad=3.24p pd=9u as=3.24p ps=9u
+M1002 vdd cin gate_nb vdd pfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1003 0 gate_nb cout 0 nfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1004 0 mode mode_b 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1005 vdd mode_b gate_nb vdd pfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1006 vdd gate_nb cout vdd pfet w=28.08u l=0.18u
++  ad=25.272p pd=57.96u as=25.272p ps=57.96u
+M1007 0 mode_b gate_x 0 nfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+C0 gate_x cin 0.30572f
+C1 cout 0 0.06029f
+C2 gate_nb cout 0.67505f
+C3 mode_b mode 0.68192f
+C4 0 mode_b 0.41515f
+C5 gate_nb mode_b 0.31774f
+C6 0 mode 0.36044f
+C7 mode_b cin 0.01015f
+C8 gate_nb 0 0.45188f
+C9 0 cin 0.19311f
+C10 gate_nb cin 0.56345f
+C11 vdd cout 0.124f
+C12 vdd mode_b 0.65555f
+C13 vdd mode 0.40883f
+C14 vdd 0 0.0619f
+C15 mode_b gate_x 0.30805f
+C16 gate_nb vdd 0.58659f
+C17 vdd cin 0.37332f
+C18 0 gate_x 0.10493f
+C19 gate_nb gate_x 0.04988f
+C20 cout 0 3.76602f
+C21 mode 0 2.11916f
+C22 cin 0 1.73272f
+C23 vdd 0 57.9123f
+C24 0 0 22.873f
+C25 gate_x 0 4.4594f ; **FLOATING
+C26 mode_b 0 7.275f ; **FLOATING
+C27 gate_nb 0 8.3061f ; **FLOATING

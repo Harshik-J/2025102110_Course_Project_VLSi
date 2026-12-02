@@ -1,0 +1,42 @@
+* NGSPICE file created from sum0.ext - technology: scmos
+
+M1000 0 c0 cb0 0 nfet w=1.35u l=0.18u
++  ad=1.215p pd=4.5u as=1.215p ps=4.5u
+M1001 vdd c0 cb0 vdd pfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1002 cb0 p0 s0 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1003 cb0 pb0 s0 vdd pfet w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1004 c0 pb0 s0 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1005 c0 p0 s0 vdd pfet w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+C0 vdd cb0 0.19525f
+C1 c0 s0 0.02894f
+C2 p0 s0 0.16824f
+C3 0 s0 0.0671f
+C4 vdd s0 0.31472f
+C5 cb0 s0 0.02911f
+C6 c0 pb0 0.12912f
+C7 p0 pb0 0.15803f
+C8 0 pb0 0.12582f
+C9 p0 c0 0.02595f
+C10 c0 0 0.38233f
+C11 vdd pb0 0.31955f
+C12 p0 0 0.12582f
+C13 pb0 cb0 0.0317f
+C14 c0 vdd 0.41063f
+C15 p0 vdd 0.20664f
+C16 c0 cb0 0.26598f
+C17 vdd 0 0.02469f
+C18 p0 cb0 0.11179f
+C19 0 cb0 0.07252f
+C20 pb0 s0 0.18615f
+C21 c0 0 2.72248f
+C22 s0 0 2.22731f
+C23 pb0 0 2.52808f
+C24 p0 0 2.57167f
+C25 0 0 2.32598f
+C26 vdd 0 15.6946f
+C27 cb0 0 1.84837f ; **FLOATING

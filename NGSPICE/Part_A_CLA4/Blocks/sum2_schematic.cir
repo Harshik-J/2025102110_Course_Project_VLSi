@@ -1,0 +1,24 @@
+* Run from this folder: ngspice -b sum2_schematic.cir
+* Standalone selected block, inverter on each observed output
+.include "../../Models/TSMC_180nm.txt"
+.temp 27
+VDD vdd 0 1.8
+Ms20n s2 pb2 c2 0 CMOSN W=2.16u L=.18u AD=1.944p AS=1.944p PD=6.12u PS=6.12u
+Ms20p s2 p2 c2 vdd CMOSP W=6.48u L=.18u AD=5.832p AS=5.832p PD=14.76u PS=14.76u
+Ms21n s2 p2 csb2 0 CMOSN W=2.16u L=.18u AD=1.944p AS=1.944p PD=6.12u PS=6.12u
+Ms21p s2 pb2 csb2 vdd CMOSP W=6.48u L=.18u AD=5.832p AS=5.832p PD=14.76u PS=14.76u
+Mln0 load0 s2 0 0 CMOSN W=.9u L=.18u
+Mlp0 load0 s2 vdd vdd CMOSP W=1.8u L=.18u
+Vp2 p2 0 PWL(0n 0 0.2n 0 0.22n 0 3.2n 0 3.22n 1.8 6.2n 1.8 6.22n 0 9.2n 0 9.22n 1.8)
+Vpb2 pb2 0 PWL(0n 0 0.2n 0 0.22n 1.8 3.2n 1.8 3.22n 0 6.2n 0 6.22n 1.8 9.2n 1.8 9.22n 0)
+Vc2 c2 0 PWL(0n 0 0.2n 0 0.22n 0 3.2n 0 3.22n 0 6.2n 0 6.22n 1.8 9.2n 1.8 9.22n 1.8)
+Vcsb2 csb2 0 PWL(0n 0 0.2n 0 0.22n 1.8 3.2n 1.8 3.22n 1.8 6.2n 1.8 6.22n 0 9.2n 0 9.22n 0)
+.control
+set filetype=binary
+set curplottitle="Harshik-Jain-2025102110-Part-I-Q3-Q5-sum2_schematic"
+save v(p2) v(pb2) v(c2) v(csb2) v(s2)
+tran 2p 12n
+write sum2_schematic.raw v(p2) v(pb2) v(c2) v(csb2) v(s2)
+quit
+.endc
+.end

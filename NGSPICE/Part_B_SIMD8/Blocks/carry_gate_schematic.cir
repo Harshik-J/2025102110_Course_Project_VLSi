@@ -1,0 +1,30 @@
+* Carry isolation truth table: cout = cin AND NOT mode; 1.8 V, 180 nm.
+.include "../../Models/TSMC_180nm.txt"
+.temp 27
+VDD vdd 0 1.8
+.subckt CARRY_GATE cin mode cout vdd vss
+Mmode_invn mode_b mode vss vss CMOSN W=1.8u L=.18u AD=1.62p AS=1.62p PD=5.4u PS=5.4u
+Mmode_invp mode_b mode vdd vdd CMOSP W=3.6u L=.18u AD=3.24p AS=3.24p PD=9u PS=9u
+Mgate_n0 gate_nb cin gate_x vss CMOSN W=5.4u L=.18u AD=4.86p AS=4.86p PD=12.6u PS=12.6u
+Mgate_n1 gate_x mode_b vss vss CMOSN W=5.4u L=.18u AD=4.86p AS=4.86p PD=12.6u PS=12.6u
+Mgate_p0 gate_nb cin vdd vdd CMOSP W=5.4u L=.18u AD=4.86p AS=4.86p PD=12.6u PS=12.6u
+Mgate_p1 gate_nb mode_b vdd vdd CMOSP W=5.4u L=.18u AD=4.86p AS=4.86p PD=12.6u PS=12.6u
+Mgate_out_n cout gate_nb vss vss CMOSN W=9u L=.18u AD=8.1p AS=8.1p PD=19.8u PS=19.8u
+Mgate_out_p cout gate_nb vdd vdd CMOSP W=28.08u L=.18u AD=25.272p AS=25.272p PD=57.96u PS=57.96u
+.ends CARRY_GATE
+Xgate cin mode cout vdd 0 CARRY_GATE
+Mloadn load cout 0 0 CMOSN W=0.9u L=0.18u
+Mloadp load cout vdd vdd CMOSP W=1.8u L=0.18u
+Vcin cin 0 PWL(0 0 2n 0 2.02n 1.8 4n 1.8 4.02n 0 6n 0 6.02n 1.8)
+Vmode mode 0 PWL(0 0 4n 0 4.02n 1.8)
+.control
+set curplottitle="Harshik-Jain-2025102110-Part-II-Q2-schematic"
+tran 2p 8n
+meas tran c00 FIND v(cout) AT=1n
+meas tran c10 FIND v(cout) AT=3n
+meas tran c01 FIND v(cout) AT=5n
+meas tran c11 FIND v(cout) AT=7n
+write carry_gate_schematic.raw
+quit
+.endc
+.end

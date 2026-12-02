@@ -1,0 +1,38 @@
+[*]
+[*] GTKWave Analyzer v3.3.127 (w)1999-2026 BSI
+[*] Thu Nov 12 04:01:51 2026
+[*]
+[dumpfile] "simd_waveform.vcd"
+[dumpfile_mtime] "Thu Nov 12 03:59:49 2026"
+[dumpfile_size] 6031
+[savefile] "simd_waveform.gtkw"
+[timestart] 0
+[size] 1400 650
+[pos] -1 -1
+*-12.276628 -1 5500 7700 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[markername] Alaunch Cin=1
+[markername] Bcapture
+[sst_width] 209
+[signals_width] 120
+[sst_expanded] 1
+[sst_vpaned_height] 174
+@28
+tb_waveform.clk
+@22
+tb_waveform.a[7:0]
+tb_waveform.b[7:0]
+@28
+tb_waveform.cin
+tb_waveform.simd_mode
+@22
+tb_waveform.sum[7:0]
+@28
+tb_waveform.carry_lo
+tb_waveform.cout
+@22
+tb_waveform.qsum[7:0]
+@28
+tb_waveform.qcarry
+tb_waveform.qcout
+[pattern_trace] 1
+[pattern_trace] 0

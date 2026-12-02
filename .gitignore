@@ -1,0 +1,16 @@
+*.raw
+*.log
+*.vvp
+*.ext
+*.res.ext
+*.sim
+*.nodes
+*.out
+*.aux
+*.synctex.gz
+.Xauthority
+.DS_Store
+Build/
+.Xil/
+*.jou
+*.str

@@ -1,0 +1,943 @@
+* NGSPICE file created from audit_flat.ext - technology: scmos
+
+M1000 0 c0 sum0.cb0 0 nfet w=1.35u l=0.18u
++  ad=1.215p pd=4.5u as=1.215p ps=4.5u
+M1001 pg2.bb2 a2 pg2.pr2 vdd pfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1002 c2 p2 s2 vdd pfet w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1003 0 carry3.cb3 c3 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1004 0 b2 pg2.bb2 0 nfet w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1005 vdd pg2.gb2 g2 vdd pfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1006 carry3.fact3_2 p2 carry3.cb3 0 nfet w=4.32u l=0.18u
++  ad=3.888p pd=10.44u as=3.888p ps=10.44u
+M1007 vdd c3 csb3 vdd pfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1008 vdd a2 pg2.ab2 vdd pfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1009 0 b3 pg3.gn3q1 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1010 carry3.foot3 c0 carry3.fact3_0 0 nfet w=4.32u l=0.18u
++  ad=3.888p pd=10.44u as=3.888p ps=10.44u
+M1011 vdd pg2.pr2 p2 vdd pfet w=16.2u l=0.18u
++  ad=14.58p pd=34.2u as=14.58p ps=34.2u
+M1012 0 a2 pg2.ab2 0 nfet w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1013 vdd c0 sum0.cb0 vdd pfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1014 vdd c3 carry3.cb3 vdd pfet w=0.27u l=0.18u
++  ad=0.4374p pd=2.88u as=0.4374p ps=2.88u
+M1015 0 carry1.cb1 c1 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1016 0 b3 pg3.bb3 0 nfet w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1017 carry1.fact1_0 p0 carry1.cb1 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1018 vdd pg0.gb0 g0 vdd pfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1019 c3 pb3 s3 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1020 vdd c1 csb1 vdd pfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1021 vdd a0 pg0.ab0 vdd pfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1022 0 a3 pg3.ab3 0 nfet w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1023 0 pg0.gb0 g0 0 nfet w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1024 vdd pg0.pr0 p0 vdd pfet w=16.2u l=0.18u
++  ad=14.58p pd=34.2u as=14.58p ps=34.2u
+M1025 carry4.foot4 g3 carry4.cb4 0 nfet w=1.08u l=0.18u
++  ad=0.972p pd=3.96u as=0.972p ps=3.96u
+M1026 vdd c1 carry1.cb1 vdd pfet w=0.27u l=0.18u
++  ad=0.4374p pd=2.88u as=0.4374p ps=2.88u
+M1027 b1 a1 pg1.pr1 0 nfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1028 carry4.foot4 g1 carry4.fact4_2 0 nfet w=3.24u l=0.18u
++  ad=2.916p pd=8.28u as=2.916p ps=8.28u
+M1029 c1 pb1 s1 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1030 0 phi carry2.foot2 0 nfet w=10.8u l=0.18u
++  ad=9.72p pd=23.4u as=9.72p ps=23.4u
+M1031 pg3.bb3 a3 pg3.pr3 vdd pfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1032 0 carry4.cb4 c4 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1033 c3 p3 s3 vdd pfet w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1034 0 p0 pb0 0 nfet w=4.05u l=0.18u
++  ad=3.645p pd=9.9u as=3.645p ps=9.9u
+M1035 vdd pg3.gb3 g3 vdd pfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1036 carry4.foot4 g2 carry4.fact4_3 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1037 vdd phi carry4.cb4 vdd pfet w=14.4u l=0.18u
++  ad=12.96p pd=30.6u as=12.96p ps=30.6u
+M1038 carry2.foot2 c0 carry2.fact2_0 0 nfet w=3.24u l=0.18u
++  ad=2.916p pd=8.28u as=2.916p ps=8.28u
+M1039 b2 a2 pg2.pr2 0 nfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1040 pg1.bb1 a1 pg1.pr1 vdd pfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1041 vdd a3 pg3.ab3 vdd pfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1042 carry4.fact4_0 p0 carry4.fact4_1 0 nfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1043 vdd pg3.pr3 p3 vdd pfet w=16.2u l=0.18u
++  ad=14.58p pd=34.2u as=14.58p ps=34.2u
+M1044 0 carry2.cb2 c2 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1045 vdd a1 pg1.gb1 vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1046 carry2.foot2 g0 carry2.fact2_1 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1047 c1 p1 s1 vdd pfet w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1048 pg2.bb2 pg2.ab2 pg2.pr2 0 nfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1049 vdd c2 csb2 vdd pfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1050 vdd a1 pg1.ab1 vdd pfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1051 vdd p1 pb1 vdd pfet w=8.1u l=0.18u
++  ad=7.29p pd=18u as=7.29p ps=18u
+M1052 pg3.bb3 pg3.ab3 pg3.pr3 0 nfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1053 sum0.cb0 p0 s0 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1054 pg0.gn0q1 a0 pg0.gb0 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1055 carry3.foot3 g0 carry3.fact3_1 0 nfet w=3.24u l=0.18u
++  ad=2.916p pd=8.28u as=2.916p ps=8.28u
+M1056 0 pg1.pr1 p1 0 nfet w=8.1u l=0.18u
++  ad=7.29p pd=18u as=7.29p ps=18u
+M1057 0 phi carry1.foot1 0 nfet w=10.8u l=0.18u
++  ad=9.72p pd=23.4u as=9.72p ps=23.4u
+M1058 vdd a2 pg2.gb2 vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1059 sum0.cb0 pb0 s0 vdd pfet w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1060 carry3.foot3 g1 carry3.fact3_2 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1061 vdd phi carry3.cb3 vdd pfet w=14.4u l=0.18u
++  ad=12.96p pd=30.6u as=12.96p ps=30.6u
+M1062 0 pg2.pr2 p2 0 nfet w=8.1u l=0.18u
++  ad=7.29p pd=18u as=7.29p ps=18u
+M1063 vdd p2 pb2 vdd pfet w=8.1u l=0.18u
++  ad=7.29p pd=18u as=7.29p ps=18u
+M1064 pg0.bb0 a0 pg0.pr0 vdd pfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1065 vdd carry3.cb3 c3 vdd pfet w=10.8u l=0.18u
++  ad=9.72p pd=23.4u as=9.72p ps=23.4u
+M1066 vdd a0 pg0.gb0 vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1067 carry1.foot1 c0 carry1.fact1_0 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1068 0 pg3.pr3 p3 0 nfet w=8.1u l=0.18u
++  ad=7.29p pd=18u as=7.29p ps=18u
+M1069 vdd p0 pb0 vdd pfet w=8.1u l=0.18u
++  ad=7.29p pd=18u as=7.29p ps=18u
+M1070 carry4.fact4_3 p3 carry4.cb4 0 nfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1071 vdd carry1.cb1 c1 vdd pfet w=10.8u l=0.18u
++  ad=9.72p pd=23.4u as=9.72p ps=23.4u
+M1072 carry4.fact4_1 p1 carry4.fact4_2 0 nfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1073 b3 a3 pg3.pr3 0 nfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1074 carry2.foot2 g1 carry2.cb2 0 nfet w=1.08u l=0.18u
++  ad=0.972p pd=3.96u as=0.972p ps=3.96u
+M1075 0 pg1.gb1 g1 0 nfet w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1076 b3 pg3.ab3 pg3.pr3 vdd pfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1077 pg0.bb0 pg0.ab0 pg0.pr0 0 nfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1078 vdd a3 pg3.gb3 vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1079 carry4.fact4_2 p2 carry4.fact4_3 0 nfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1080 vdd c4 carry4.cb4 vdd pfet w=0.27u l=0.18u
++  ad=0.4374p pd=2.88u as=0.4374p ps=2.88u
+M1081 csb2 p2 s2 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1082 0 b0 pg0.gn0q1 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1083 b1 pg1.ab1 pg1.pr1 vdd pfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1084 0 p1 pb1 0 nfet w=4.05u l=0.18u
++  ad=3.645p pd=9.9u as=3.645p ps=9.9u
+M1085 carry4.foot4 c0 carry4.fact4_0 0 nfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1086 vdd phi carry2.cb2 vdd pfet w=14.4u l=0.18u
++  ad=12.96p pd=30.6u as=12.96p ps=30.6u
+M1087 0 pg2.gb2 g2 0 nfet w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1088 vdd p3 pb3 vdd pfet w=8.1u l=0.18u
++  ad=7.29p pd=18u as=7.29p ps=18u
+M1089 vdd carry4.cb4 c4 vdd pfet w=10.8u l=0.18u
++  ad=9.72p pd=23.4u as=9.72p ps=23.4u
+M1090 vdd b1 pg1.gb1 vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1091 c0 pb0 s0 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1092 0 p2 pb2 0 nfet w=4.05u l=0.18u
++  ad=3.645p pd=9.9u as=3.645p ps=9.9u
+M1093 0 c3 csb3 0 nfet w=4.05u l=0.18u
++  ad=3.645p pd=9.9u as=3.645p ps=9.9u
+M1094 csb2 pb2 s2 vdd pfet w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1095 0 pg3.gb3 g3 0 nfet w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1096 0 b1 pg1.bb1 0 nfet w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1097 vdd carry2.cb2 c2 vdd pfet w=10.8u l=0.18u
++  ad=9.72p pd=23.4u as=9.72p ps=23.4u
+M1098 vdd b2 pg2.bb2 vdd pfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1099 0 p3 pb3 0 nfet w=4.05u l=0.18u
++  ad=3.645p pd=9.9u as=3.645p ps=9.9u
+M1100 0 a1 pg1.ab1 0 nfet w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1101 carry3.foot3 g2 carry3.cb3 0 nfet w=1.08u l=0.18u
++  ad=0.972p pd=3.96u as=0.972p ps=3.96u
+M1102 0 b0 pg0.bb0 0 nfet w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1103 c0 p0 s0 vdd pfet w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1104 0 c1 csb1 0 nfet w=4.05u l=0.18u
++  ad=3.645p pd=9.9u as=3.645p ps=9.9u
+M1105 csb3 p3 s3 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1106 carry3.fact3_0 p0 carry3.fact3_1 0 nfet w=4.32u l=0.18u
++  ad=3.888p pd=10.44u as=3.888p ps=10.44u
+M1107 b2 pg2.ab2 pg2.pr2 vdd pfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1108 vdd b0 pg0.bb0 vdd pfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1109 pg1.gn1q1 a1 pg1.gb1 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1110 0 a0 pg0.ab0 0 nfet w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1111 carry1.foot1 g0 carry1.cb1 0 nfet w=1.08u l=0.18u
++  ad=0.972p pd=3.96u as=0.972p ps=3.96u
+M1112 vdd b2 pg2.gb2 vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1113 b0 a0 pg0.pr0 0 nfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1114 csb1 p1 s1 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1115 b0 pg0.ab0 pg0.pr0 vdd pfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1116 csb3 pb3 s3 vdd pfet w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1117 0 phi carry4.foot4 0 nfet w=10.8u l=0.18u
++  ad=9.72p pd=23.4u as=9.72p ps=23.4u
+M1118 pg2.gn2q1 a2 pg2.gb2 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1119 vdd phi carry1.cb1 vdd pfet w=14.4u l=0.18u
++  ad=12.96p pd=30.6u as=12.96p ps=30.6u
+M1120 vdd b0 pg0.gb0 vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1121 vdd b3 pg3.bb3 vdd pfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1122 csb1 pb1 s1 vdd pfet w=6.48u l=0.18u
++  ad=5.832p pd=14.76u as=5.832p ps=14.76u
+M1123 0 c2 csb2 0 nfet w=4.05u l=0.18u
++  ad=3.645p pd=9.9u as=3.645p ps=9.9u
+M1124 carry2.fact2_0 p0 carry2.fact2_1 0 nfet w=3.24u l=0.18u
++  ad=2.916p pd=8.28u as=2.916p ps=8.28u
+M1125 pg3.gn3q1 a3 pg3.gb3 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1126 carry4.foot4 g0 carry4.fact4_1 0 nfet w=4.32u l=0.18u
++  ad=3.888p pd=10.44u as=3.888p ps=10.44u
+M1127 vdd pg1.gb1 g1 vdd pfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1128 vdd b1 pg1.bb1 vdd pfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1129 carry2.fact2_1 p1 carry2.cb2 0 nfet w=3.24u l=0.18u
++  ad=2.916p pd=8.28u as=2.916p ps=8.28u
+M1130 vdd b3 pg3.gb3 vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1131 vdd pg1.pr1 p1 vdd pfet w=16.2u l=0.18u
++  ad=14.58p pd=34.2u as=14.58p ps=34.2u
+M1132 pg1.bb1 pg1.ab1 pg1.pr1 0 nfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1133 vdd c2 carry2.cb2 vdd pfet w=0.27u l=0.18u
++  ad=0.4374p pd=2.88u as=0.4374p ps=2.88u
+M1134 c2 pb2 s2 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1135 0 b1 pg1.gn1q1 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1136 0 pg0.pr0 p0 0 nfet w=8.1u l=0.18u
++  ad=7.29p pd=18u as=7.29p ps=18u
+M1137 0 phi carry3.foot3 0 nfet w=10.8u l=0.18u
++  ad=9.72p pd=23.4u as=9.72p ps=23.4u
+M1138 carry3.fact3_1 p1 carry3.fact3_2 0 nfet w=4.32u l=0.18u
++  ad=3.888p pd=10.44u as=3.888p ps=10.44u
+M1139 0 b2 pg2.gn2q1 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+C0 pb0 carry1.foot1 0.01955f
+C1 carry3.fact3_1 p0 0.15983f
+C2 carry4.foot4 c0 0.16273f
+C3 pg3.gb3 pg3.gn3q1 0.08256f
+C4 p1 vdd 0.979f
+C5 g3 c4 0.01221f
+C6 g3 pg3.gb3 0.21663f
+C7 p3 p0 0.03572f
+C8 carry4.fact4_0 carry4.fact4_1 0.00164f
+C9 0 b3 0.45216f
+C10 pg2.gn2q1 0 0.05035f
+C11 0 pg1.pr1 0.33452f
+C12 p1 carry3.cb3 0.00561f
+C13 p1 carry2.foot2 0.01032f
+C14 pg1.bb1 pg1.pr1 0.01888f
+C15 a3 pg3.gb3 0.20054f
+C16 pg0.bb0 b0 0.32005f
+C17 a1 pg1.pr1 0.18054f
+C18 a2 pg2.pr2 0.18054f
+C19 sum0.cb0 c0 0.26598f
+C20 carry1.cb1 c0 0.04272f
+C21 0 carry4.foot4 0.2751f
+C22 p1 carry2.cb2 0.13912f
+C23 g2 p2 0.25536f
+C24 pg0.ab0 b0 0.1464f
+C25 pg2.gb2 vdd 0.37036f
+C26 pb3 vdd 0.67783f
+C27 pg2.bb2 b2 0.32005f
+C28 p3 pg3.ab3 0.01103f
+C29 carry4.cb4 vdd 0.40553f
+C30 vdd phi 1.77814f
+C31 csb1 pb1 0.02095f
+C32 g0 carry4.foot4 0.55175f
+C33 carry3.foot3 g1 0.20489f
+C34 g2 c3 0.02688f
+C35 pb3 pg3.pr3 0.16011f
+C36 pg0.ab0 pg0.bb0 0.1247f
+C37 p1 carry3.fact3_2 0.17027f
+C38 g2 c0 0.0936f
+C39 pb1 g1 0.042f
+C40 g2 carry3.fact3_0 0.0053f
+C41 pb3 pg3.bb3 0.00618f
+C42 carry2.foot2 phi 0.2102f
+C43 carry3.cb3 phi 0.08421f
+C44 0 sum0.cb0 0.07252f
+C45 carry1.cb1 0 0.25463f
+C46 pg2.gn2q1 a2 0.15165f
+C47 p1 csb3 0.01832f
+C48 carry4.fact4_2 vdd 0.03468f
+C49 carry2.cb2 phi 0.08413f
+C50 p0 carry4.foot4 0.01143f
+C51 b0 a0 0.27068f
+C52 pb2 p1 0.02761f
+C53 b0 pb0 0.01756f
+C54 carry1.cb1 g0 0.19755f
+C55 p1 carry4.fact4_1 0.16339f
+C56 c1 carry1.cb1 0.51241f
+C57 b1 vdd 0.7205f
+C58 g2 0 0.42615f
+C59 pg0.bb0 a0 0.03544f
+C60 pg3.gn3q1 vdd 0.14964f
+C61 pg3.ab3 b3 0.1464f
+C62 pg0.bb0 pb0 0.00618f
+C63 pg0.pr0 c0 0
+C64 csb1 pb0 0.04214f
+C65 g3 vdd 0.26734f
+C66 s0 c0 0.02894f
+C67 pg0.ab0 a0 0.39345f
+C68 pg0.ab0 pb0 0.01095f
+C69 g0 g2 0.06683f
+C70 carry3.fact3_1 p1 0.16707f
+C71 pg0.gb0 b0 0.02855f
+C72 carry1.foot1 vdd 0.13382f
+C73 pb3 csb3 0.02095f
+C74 g3 pg3.pr3 0.03115f
+C75 csb3 carry4.cb4 0.00396f
+C76 sum0.cb0 p0 0.11179f
+C77 carry4.fact4_0 carry4.foot4 0.00164f
+C78 carry1.cb1 p0 0.15345f
+C79 a3 vdd 0.68765f
+C80 csb3 phi 0.02976f
+C81 p3 p1 0.0352f
+C82 g3 pg3.bb3 0.12719f
+C83 g1 carry2.fact2_0 0.00192f
+C84 p2 c3 0.18322f
+C85 carry4.fact4_3 vdd 0.05653f
+C86 pb2 phi 0.0164f
+C87 c4 g1 0.00255f
+C88 pg3.pr3 a3 0.18054f
+C89 p1 s1 0.16824f
+C90 p2 c0 0.03478f
+C91 0 pg0.pr0 0.29147f
+C92 pg2.ab2 b2 0.1464f
+C93 b2 vdd 0.79092f
+C94 pg1.ab1 pg1.pr1 0.1801f
+C95 a3 pg3.bb3 0.03544f
+C96 g2 p0 0.10882f
+C97 c2 p2 0.02604f
+C98 s0 0 0.0671f
+C99 c3 c0 0.0604f
+C100 carry1.cb1 carry1.fact1_0 0
+C101 g0 pg0.pr0 0.03115f
+C102 pb0 a0 0.02127f
+C103 a2 g2 0.02077f
+C104 carry3.fact3_0 c0 0.12776f
+C105 c2 c0 0.0604f
+C106 p3 pb3 1.2063f
+C107 carry4.fact4_2 carry4.fact4_1 0.00164f
+C108 p3 carry4.cb4 0.14647f
+C109 c3 s3 0.01896f
+C110 p3 phi 0.16463f
+C111 p2 0 0.69945f
+C112 pg1.pr1 p1 0.31978f
+C113 pg0.gb0 a0 0.20054f
+C114 0 c3 0.63641f
+C115 pg0.pr0 p0 0.31978f
+C116 0 c0 1.91221f
+C117 g0 p2 0.03788f
+C118 s0 p0 0.16824f
+C119 carry3.fact3_0 0 0.07578f
+C120 c2 0 0.61247f
+C121 p1 carry4.foot4 0.01032f
+C122 g0 c3 0.01432f
+C123 carry2.fact2_1 c0 0.0307f
+C124 b0 vdd 0.72039f
+C125 g0 c0 0.18549f
+C126 c1 c0 0.0764f
+C127 g0 carry3.fact3_0 0.00511f
+C128 0 s3 0.06718f
+C129 carry3.foot3 vdd 0.25621f
+C130 c2 g0 0.02144f
+C131 pb3 b3 0.01756f
+C132 csb2 p2 0.21238f
+C133 c1 c2 0.03235f
+C134 0 pg0.gn0q1 0.05035f
+C135 pg0.bb0 vdd 0.19832f
+C136 pg2.gn2q1 pg2.gb2 0.08256f
+C137 p2 p0 0.12765f
+C138 pb1 vdd 0.64651f
+C139 csb1 vdd 0.23786f
+C140 pb2 b2 0.01756f
+C141 p3 g3 0.1863f
+C142 pg0.ab0 vdd 0.259f
+C143 p0 c3 0.02177f
+C144 a2 p2 0.03154f
+C145 carry3.foot3 carry3.cb3 0.09977f
+C146 pg1.bb1 0 0.08051f
+C147 g1 vdd 0.4635f
+C148 pg1.gn1q1 vdd 0.14964f
+C149 pb3 carry4.foot4 0.0294f
+C150 p0 c0 0.29173f
+C151 a1 0 0.82432f
+C152 pb1 carry2.foot2 0.0164f
+C153 carry4.foot4 carry4.cb4 0.09989f
+C154 carry2.fact2_1 0 0.08822f
+C155 csb2 c2 0.63195f
+C156 carry3.fact3_0 p0 0.15663f
+C157 g0 0 0.90301f
+C158 p3 a3 0.03154f
+C159 c1 0 0.6239f
+C160 carry4.foot4 phi 0.22101f
+C161 a1 pg1.bb1 0.03544f
+C162 c2 p0 0.02178f
+C163 g1 carry3.cb3 0.02147f
+C164 carry2.foot2 g1 0.19111f
+C165 p3 carry4.fact4_3 0.18664f
+C166 pb1 carry2.cb2 0.01506f
+C167 csb1 carry2.cb2 0.00292f
+C168 g0 carry2.fact2_1 0.16733f
+C169 g2 p1 0.06185f
+C170 carry3.foot3 carry3.fact3_2 0.10915f
+C171 c1 g0 0.02117f
+C172 g1 carry2.cb2 0.21732f
+C173 carry1.fact1_0 c0 0.11794f
+C174 b1 pg1.pr1 0.03951f
+C175 csb2 0 0.11293f
+C176 0 pg1.gb1 0.22614f
+C177 b3 pg3.gn3q1 0.16951f
+C178 pg2.pr2 b2 0.03951f
+C179 carry4.foot4 carry4.fact4_2 0.0112f
+C180 carry4.fact4_0 c0 0.13267f
+C181 vdd a0 0.68753f
+C182 0 p0 0.98527f
+C183 pb0 vdd 0.57865f
+C184 g3 b3 0.03171f
+C185 g1 carry3.fact3_2 0.17208f
+C186 carry1.cb1 phi 0.0789f
+C187 a1 pg1.gb1 0.20054f
+C188 carry3.foot3 csb3 0.0384f
+C189 a2 0 0.80485f
+C190 csb2 g0 0.0341f
+C191 carry2.fact2_1 p0 0.15492f
+C192 csb2 c1 0.02954f
+C193 g0 p0 0.59099f
+C194 carry2.fact2_0 vdd 0.03234f
+C195 c1 p0 0.17472f
+C196 c4 vdd 0.20025f
+C197 pb2 carry3.foot3 0.01533f
+C198 pg2.bb2 vdd 0.19832f
+C199 pg2.bb2 pg2.ab2 0.1247f
+C200 a3 b3 0.27068f
+C201 pg3.gb3 vdd 0.37036f
+C202 pb3 g2 0.03292f
+C203 g2 pg2.gb2 0.21663f
+C204 g3 carry4.foot4 0.19396f
+C205 g2 carry4.cb4 0.01764f
+C206 carry1.fact1_0 0 0.05369f
+C207 pg0.gb0 vdd 0.37036f
+C208 csb3 g1 0.00251f
+C209 g2 phi 0.00271f
+C210 pg3.ab3 0 0.17293f
+C211 carry2.foot2 carry2.fact2_0 0
+C212 0 carry4.fact4_0 0.08675f
+C213 pb2 g1 0.04234f
+C214 pg2.gn2q1 b2 0.16951f
+C215 g0 carry1.fact1_0 0.00511f
+C216 csb2 p0 0.02111f
+C217 carry3.foot3 carry3.fact3_1 0.0112f
+C218 carry4.foot4 carry4.fact4_3 0.10915f
+C219 p2 p1 0.34055f
+C220 carry3.fact3_1 g1 0.00288f
+C221 carry1.cb1 carry1.foot1 0.07353f
+C222 p1 c3 0.01903f
+C223 pb1 s1 0.18615f
+C224 carry1.fact1_0 p0 0.14312f
+C225 csb1 s1 0.00881f
+C226 pg1.ab1 0 0.17769f
+C227 p3 g1 0.06494f
+C228 p1 c0 0.04484f
+C229 carry4.fact4_0 p0 0.15295f
+C230 pg1.ab1 pg1.bb1 0.1247f
+C231 g2 g3 0.14143f
+C232 s2 vdd 0.41023f
+C233 c2 p1 0.17396f
+C234 a1 pg1.ab1 0.39345f
+C235 c4 csb3 0.01512f
+C236 pb3 p2 0.0126f
+C237 pb2 pg2.bb2 0.00618f
+C238 p2 carry4.cb4 0.00637f
+C239 p2 phi 0.11359f
+C240 pb3 c3 0.1194f
+C241 g2 carry4.fact4_3 0.1701f
+C242 c3 carry4.cb4 0.00562f
+C243 0 p1 0.84224f
+C244 pb3 c0 0.01489f
+C245 c3 phi 0.03357f
+C246 pg2.ab2 vdd 0.2421f
+C247 carry4.cb4 c0 0.02047f
+C248 g2 b2 0.03171f
+C249 pg1.bb1 p1 0.01398f
+C250 pb1 pg1.pr1 0.16011f
+C251 phi c0 0.0451f
+C252 a1 p1 0.03154f
+C253 pg3.pr3 vdd 0.50105f
+C254 carry2.fact2_1 p1 0.16032f
+C255 c2 phi 0.03387f
+C256 g0 p1 0.05067f
+C257 pg1.pr1 g1 0.03115f
+C258 p2 carry4.fact4_2 0.17383f
+C259 c1 p1 0.02604f
+C260 carry3.cb3 vdd 0.41827f
+C261 carry2.foot2 vdd 0.16776f
+C262 p3 c4 0.03579f
+C263 pb3 s3 0.18615f
+C264 pg3.bb3 vdd 0.19832f
+C265 carry2.cb2 vdd 0.49807f
+C266 pg2.bb2 pg2.pr2 0.01888f
+C267 carry4.fact4_2 c0 0.0307f
+C268 g1 carry4.foot4 0.21146f
+C269 pg3.pr3 pg3.bb3 0.01888f
+C270 pb3 0 0.27649f
+C271 pg2.gb2 0 0.22614f
+C272 0 carry4.cb4 0.25562f
+C273 csb2 p1 0.05129f
+C274 0 phi 1.03548f
+C275 g3 p2 0.01883f
+C276 p0 p1 0.79161f
+C277 pb2 s2 0.18615f
+C278 carry3.fact3_2 vdd 0.14088f
+C279 carry2.foot2 carry2.cb2 0.08606f
+C280 pb3 g0 0.04203f
+C281 g0 carry4.cb4 0.06064f
+C282 g0 phi 0.08454f
+C283 c1 phi 0.01528f
+C284 g3 c0 0.05256f
+C285 csb1 carry1.cb1 0.15178f
+C286 carry3.fact3_2 carry3.cb3 0.0013f
+C287 0 carry4.fact4_2 0.11466f
+C288 p2 carry4.fact4_3 0.17518f
+C289 carry1.foot1 c0 0.13826f
+C290 csb3 vdd 0.22497f
+C291 carry3.foot3 g2 0.20856f
+C292 pg3.gb3 b3 0.02855f
+C293 p2 b2 0.09041f
+C294 pb2 pg2.ab2 0.01095f
+C295 pb2 vdd 0.66556f
+C296 pb3 p0 0.0126f
+C297 b1 0 0.45238f
+C298 carry4.fact4_3 c0 0.0307f
+C299 p0 carry4.cb4 0.01468f
+C300 csb2 phi 0.03085f
+C301 carry4.fact4_1 vdd 0.06182f
+C302 0 pg3.gn3q1 0.05035f
+C303 p0 phi 0.08185f
+C304 csb3 carry3.cb3 0.15167f
+C305 b1 pg1.bb1 0.32005f
+C306 g2 g1 0.34945f
+C307 c4 carry4.foot4 0.03027f
+C308 a2 pg2.gb2 0.20054f
+C309 g3 0 0.22459f
+C310 a1 b1 0.27068f
+C311 pb2 carry3.cb3 0.0152f
+C312 0 carry1.foot1 0.1308f
+C313 b0 pg0.pr0 0.03951f
+C314 carry3.fact3_1 vdd 0.03468f
+C315 sum0.cb0 pb0 0.0317f
+C316 0 a3 0.80485f
+C317 carry1.cb1 pb0 0.01507f
+C318 g0 g3 0.02554f
+C319 pb3 pg3.ab3 0.01095f
+C320 pg0.bb0 pg0.pr0 0.01888f
+C321 p3 vdd 0.66869f
+C322 pg1.ab1 p1 0.01103f
+C323 0 carry4.fact4_3 0.12275f
+C324 g0 carry1.foot1 0.24016f
+C325 c1 carry1.foot1 0.02222f
+C326 vdd s1 0.39388f
+C327 b1 pg1.gb1 0.02855f
+C328 pg2.pr2 vdd 0.50861f
+C329 pg2.pr2 pg2.ab2 0.1801f
+C330 pg0.ab0 pg0.pr0 0.1801f
+C331 p3 pg3.pr3 0.31978f
+C332 0 b2 0.45837f
+C333 p3 pg3.bb3 0.01398f
+C334 g3 p0 0.04105f
+C335 carry3.foot3 p2 0.01032f
+C336 pb2 csb3 0.04214f
+C337 p0 carry1.foot1 0.0104f
+C338 g2 c4 0.00256f
+C339 g2 pg2.bb2 0.12719f
+C340 carry3.fact3_1 carry3.fact3_2 0.0013f
+C341 carry3.foot3 c3 0.01929f
+C342 carry3.foot3 c0 0.15964f
+C343 p2 g1 0.03647f
+C344 carry3.foot3 carry3.fact3_0 0.0013f
+C345 b3 vdd 0.7205f
+C346 pg0.pr0 a0 0.18054f
+C347 pg2.gn2q1 vdd 0.14964f
+C348 pg1.pr1 vdd 0.52608f
+C349 pb1 c0 0.01489f
+C350 csb1 c0 0.01465f
+C351 pg0.pr0 pb0 0.16011f
+C352 g1 c3 0.01496f
+C353 g3 pg3.ab3 0.01062f
+C354 carry1.fact1_0 carry1.foot1 0.0444f
+C355 pg3.pr3 b3 0.03951f
+C356 c2 pb1 0.04665f
+C357 g1 c0 0.61953f
+C358 s0 pb0 0.18615f
+C359 b0 pg0.gn0q1 0.16951f
+C360 carry3.fact3_0 g1 0.00192f
+C361 p3 csb3 0.22099f
+C362 a2 b2 0.27068f
+C363 carry4.foot4 vdd 0.21677f
+C364 pg3.bb3 b3 0.32005f
+C365 c2 g1 0.02502f
+C366 b0 0 0.45211f
+C367 pg3.ab3 a3 0.39345f
+C368 pb3 p1 0.01249f
+C369 p1 carry4.cb4 0.00677f
+C370 carry3.foot3 0 0.2178f
+C371 p1 phi 0.08441f
+C372 pg0.bb0 0 0.08051f
+C373 b1 pg1.ab1 0.1464f
+C374 pb2 pg2.pr2 0.16011f
+C375 0 pb1 0.25278f
+C376 g0 b0 0.03171f
+C377 csb1 0 0.11293f
+C378 pg1.bb1 pb1 0.00618f
+C379 pg0.ab0 0 0.2123f
+C380 g0 carry3.foot3 0.49293f
+C381 0 g1 0.57685f
+C382 0 pg1.gn1q1 0.05035f
+C383 g0 pg0.bb0 0.12719f
+C384 a1 pb1 0.02127f
+C385 sum0.cb0 vdd 0.19525f
+C386 pg1.bb1 g1 0.12719f
+C387 pb0 c0 0.14401f
+C388 g0 pb1 0.04234f
+C389 carry1.cb1 vdd 0.43685f
+C390 csb1 g0 0.06979f
+C391 p2 c4 0.01891f
+C392 c1 pb1 0.1194f
+C393 p1 carry4.fact4_2 0.16474f
+C394 csb1 c1 0.61559f
+C395 pg2.bb2 p2 0.01398f
+C396 a1 g1 0.02077f
+C397 g0 pg0.ab0 0.01062f
+C398 pb3 carry4.cb4 0.01364f
+C399 carry2.fact2_1 g1 0.00288f
+C400 a1 pg1.gn1q1 0.15165f
+C401 g0 g1 0.74408f
+C402 c4 c3 0.01734f
+C403 pb3 phi 0.00169f
+C404 b0 p0 0.09041f
+C405 carry2.fact2_0 c0 0.12285f
+C406 carry4.cb4 phi 0.08526f
+C407 b1 p1 0.09041f
+C408 c4 c0 0.01356f
+C409 carry3.foot3 p0 0.01409f
+C410 g2 vdd 0.34871f
+C411 g2 pg2.ab2 0.01062f
+C412 pg0.gn0q1 a0 0.15165f
+C413 pg0.bb0 p0 0.01398f
+C414 csb2 pb1 0.04214f
+C415 csb2 csb1 0.02978f
+C416 g3 p1 0.01656f
+C417 pb1 p0 0.0278f
+C418 csb1 p0 0.05002f
+C419 0 a0 0.80479f
+C420 0 pb0 0.25246f
+C421 csb2 g1 0.04879f
+C422 g1 pg1.gb1 0.21663f
+C423 pg0.ab0 p0 0.01103f
+C424 pg1.gb1 pg1.gn1q1 0.08256f
+C425 p0 g1 0.15882f
+C426 g2 carry3.cb3 0.21796f
+C427 carry4.foot4 carry4.fact4_1 0.01154f
+C428 g0 a0 0.02077f
+C429 0 carry2.fact2_0 0.06482f
+C430 pg0.gb0 pg0.gn0q1 0.08256f
+C431 c4 0 0.04436f
+C432 g0 pb0 0.04445f
+C433 c1 pb0 0.04558f
+C434 pg2.bb2 0 0.08051f
+C435 0 pg3.gb3 0.22614f
+C436 pg0.gb0 0 0.22614f
+C437 p3 b3 0.09041f
+C438 pg0.pr0 vdd 0.51385f
+C439 p2 s2 0.16824f
+C440 carry2.fact2_1 carry2.fact2_0 0
+C441 pb3 g3 0.0415f
+C442 g0 carry2.fact2_0 0.00511f
+C443 g0 c4 0.05824f
+C444 g3 carry4.cb4 0.21287f
+C445 g2 carry3.fact3_2 0.00547f
+C446 s0 vdd 0.31483f
+C447 g3 phi 0
+C448 pg0.gb0 g0 0.21663f
+C449 p0 a0 0.03154f
+C450 carry1.foot1 phi 0.19925f
+C451 pb3 a3 0.02127f
+C452 p0 pb0 1.11095f
+C453 p3 carry4.foot4 0.15229f
+C454 pb3 carry4.fact4_3 0.01791f
+C455 c2 s2 0.01896f
+C456 g2 csb3 0.025f
+C457 carry4.fact4_3 carry4.cb4 0.00164f
+C458 p0 carry2.fact2_0 0.14988f
+C459 p2 vdd 0.76665f
+C460 p2 pg2.ab2 0.01103f
+C461 c4 p0 0.02159f
+C462 pb2 g2 0.04248f
+C463 pg2.gb2 b2 0.02855f
+C464 pg1.ab1 pb1 0.01095f
+C465 c3 vdd 0.66931f
+C466 a2 pg2.bb2 0.03544f
+C467 vdd c0 0.61588f
+C468 p2 carry3.cb3 0.14374f
+C469 pg1.ab1 g1 0.01062f
+C470 0 s2 0.06718f
+C471 carry3.fact3_0 vdd 0.03234f
+C472 c2 vdd 0.60293f
+C473 carry4.fact4_3 carry4.fact4_2 0.00164f
+C474 c3 carry3.cb3 0.51334f
+C475 g2 carry3.fact3_1 0.00785f
+C476 carry3.cb3 c0 0.02047f
+C477 carry2.foot2 c0 0.14265f
+C478 carry3.foot3 p1 0.01032f
+C479 a3 pg3.gn3q1 0.15165f
+C480 vdd s3 0.42659f
+C481 c2 carry2.foot2 0.01956f
+C482 c2 carry3.cb3 0.00715f
+C483 p3 g2 0.07853f
+C484 pb1 p1 1.18107f
+C485 pg0.gn0q1 vdd 0.14964f
+C486 csb1 p1 0.22099f
+C487 g3 a3 0.02077f
+C488 carry2.cb2 c0 0.02047f
+C489 p2 carry3.fact3_2 0.17751f
+C490 0 vdd 8.09528f
+C491 0 pg2.ab2 0.17293f
+C492 g2 pg2.pr2 0.03115f
+C493 p1 g1 0.37524f
+C494 c2 carry2.cb2 0.51334f
+C495 pg1.bb1 vdd 0.19832f
+C496 pg3.pr3 0 0.29147f
+C497 csb2 s2 0.00881f
+C498 carry3.fact3_2 c0 0.0307f
+C499 a1 vdd 0.68765f
+C500 carry2.fact2_1 vdd 0.03468f
+C501 g0 vdd 0.54917f
+C502 0 carry2.foot2 0.16793f
+C503 p2 csb3 0.05237f
+C504 0 carry3.cb3 0.26387f
+C505 c1 vdd 0.63905f
+C506 0 pg3.bb3 0.08051f
+C507 pb2 p2 1.18958f
+C508 csb3 c3 0.6483f
+C509 carry3.foot3 phi 0.22098f
+C510 0 carry2.cb2 0.27445f
+C511 carry2.fact2_1 carry2.foot2 0.10915f
+C512 g0 carry2.foot2 0.36505f
+C513 g0 carry3.cb3 0.03118f
+C514 pb2 c3 0.04665f
+C515 pb1 phi 0.0164f
+C516 csb1 phi 0.01527f
+C517 pb3 g1 0.04214f
+C518 g1 carry4.cb4 0.01546f
+C519 c2 csb3 0.03001f
+C520 pb2 c0 0.01489f
+C521 pg1.gb1 vdd 0.37036f
+C522 csb2 vdd 0.23118f
+C523 carry2.fact2_1 carry2.cb2 0
+C524 g1 phi 0.00132f
+C525 g0 carry2.cb2 0.02757f
+C526 0 carry3.fact3_2 0.09918f
+C527 p0 vdd 0.99048f
+C528 carry4.fact4_1 c0 0.0307f
+C529 c1 carry2.cb2 0.00539f
+C530 pb2 c2 0.1194f
+C531 csb3 s3 0.00881f
+C532 a2 vdd 0.69319f
+C533 a2 pg2.ab2 0.39345f
+C534 csb2 carry2.foot2 0.03404f
+C535 csb2 carry3.cb3 0.0014f
+C536 c4 p1 0.01906f
+C537 g2 carry4.foot4 0.22433f
+C538 g0 carry3.fact3_2 0.00529f
+C539 p0 carry3.cb3 0.01103f
+C540 p3 p2 0.04418f
+C541 p0 carry2.foot2 0.0104f
+C542 0 csb3 0.11293f
+C543 carry3.fact3_1 c0 0.0307f
+C544 g1 carry4.fact4_2 0.16465f
+C545 carry1.fact1_0 vdd 0.03234f
+C546 csb2 carry2.cb2 0.15439f
+C547 carry3.fact3_1 carry3.fact3_0 0.0013f
+C548 p2 pg2.pr2 0.31978f
+C549 p3 c3 0.02604f
+C550 p0 carry2.cb2 0.01565f
+C551 b1 pb1 0.01756f
+C552 pb2 0 0.25278f
+C553 p3 c0 0.02472f
+C554 pg3.ab3 vdd 0.24201f
+C555 0 carry4.fact4_1 0.11913f
+C556 g0 csb3 0.04278f
+C557 b1 g1 0.03171f
+C558 pb0 phi 0.01637f
+C559 pg2.pr2 c0 0
+C560 b1 pg1.gn1q1 0.16951f
+C561 pg3.ab3 pg3.pr3 0.1801f
+C562 pb2 g0 0.04222f
+C563 pb3 c4 0.03005f
+C564 csb1 carry1.foot1 0.02968f
+C565 g0 carry4.fact4_1 0.15912f
+C566 g3 g1 0.04181f
+C567 c4 carry4.cb4 0.41247f
+C568 pg3.ab3 pg3.bb3 0.1247f
+C569 p3 s3 0.16824f
+C570 carry3.fact3_1 0 0.10369f
+C571 c4 phi 0.04203f
+C572 p0 csb3 0.02088f
+C573 p3 0 0.55854f
+C574 csb2 pb2 0.02095f
+C575 g0 carry3.fact3_1 0.17232f
+C576 pg1.ab1 vdd 0.24652f
+C577 0 s1 0.06718f
+C578 pb2 p0 0.02772f
+C579 pg2.pr2 0 0.29147f
+C580 p0 carry4.fact4_1 0.1543f
+C581 p3 g0 0.06494f
+C582 pg1.pr1 c0 0
+C583 a2 pb2 0.02127f
+C584 p2 carry4.foot4 0.01032f
+C585 s0 sum0.cb0 0.02911f
+C586 c1 s1 0.01896f
+C587 b3 0 7.22303f
+C588 a3 0 7.87939f
+C589 b2 0 7.22303f
+C590 a2 0 7.87939f
+C591 b1 0 7.22303f
+C592 a1 0 7.87939f
+C593 b0 0 7.22303f
+C594 a0 0 7.87939f
+C595 c4 0 2.97192f
+C596 phi 0 27.5855f
+C597 s3 0 2.60152f
+C598 s2 0 2.58329f
+C599 s1 0 2.56506f
+C600 c0 0 20.2975f
+C601 s0 0 2.47694f
+C602 0 0 75.5761f
+C603 vdd 0 0.39882p
+C604 pg3.gn3q1 0 2.03409f ; **FLOATING
+C605 pg2.gn2q1 0 2.03409f ; **FLOATING
+C606 pg1.gn1q1 0 2.03409f ; **FLOATING
+C607 pg0.gn0q1 0 2.03409f ; **FLOATING
+C608 pg3.gb3 0 4.56997f ; **FLOATING
+C609 pg3.bb3 0 2.97126f ; **FLOATING
+C610 pg3.ab3 0 4.26947f ; **FLOATING
+C611 pg2.gb2 0 4.56997f ; **FLOATING
+C612 pg2.bb2 0 2.97126f ; **FLOATING
+C613 pg2.ab2 0 4.26947f ; **FLOATING
+C614 pg1.gb1 0 4.56997f ; **FLOATING
+C615 pg1.bb1 0 2.97126f ; **FLOATING
+C616 pg1.ab1 0 4.26947f ; **FLOATING
+C617 pg0.gb0 0 4.56997f ; **FLOATING
+C618 pg0.bb0 0 2.97126f ; **FLOATING
+C619 pg0.ab0 0 4.26947f ; **FLOATING
+C620 pg3.pr3 0 7.58208f ; **FLOATING
+C621 pg2.pr2 0 7.58208f ; **FLOATING
+C622 pg1.pr1 0 7.58208f ; **FLOATING
+C623 pg0.pr0 0 7.58208f ; **FLOATING
+C624 carry4.fact4_0 0 2.17846f ; **FLOATING
+C625 carry4.fact4_1 0 3.22666f ; **FLOATING
+C626 carry4.fact4_2 0 3.46458f ; **FLOATING
+C627 carry4.fact4_3 0 3.63726f ; **FLOATING
+C628 g3 0 3.7383f ; **FLOATING
+C629 carry3.fact3_0 0 2.3382f ; **FLOATING
+C630 carry3.fact3_1 0 3.44005f ; **FLOATING
+C631 carry3.fact3_2 0 3.61273f ; **FLOATING
+C632 g2 0 8.87217f ; **FLOATING
+C633 carry4.foot4 0 8.06873f ; **FLOATING
+C634 carry2.fact2_0 0 2.31368f ; **FLOATING
+C635 carry2.fact2_1 0 3.37028f ; **FLOATING
+C636 g1 0 13.6828f ; **FLOATING
+C637 carry3.foot3 0 6.67543f ; **FLOATING
+C638 carry1.fact1_0 0 2.27452f ; **FLOATING
+C639 g0 0 18.9076f ; **FLOATING
+C640 carry2.foot2 0 5.04154f ; **FLOATING
+C641 carry1.foot1 0 3.5823f ; **FLOATING
+C642 carry4.cb4 0 6.76499f ; **FLOATING
+C643 carry3.cb3 0 6.79051f ; **FLOATING
+C644 carry2.cb2 0 6.88581f ; **FLOATING
+C645 carry1.cb1 0 7.05846f ; **FLOATING
+C646 csb3 0 7.47792f ; **FLOATING
+C647 c3 0 10.9269f ; **FLOATING
+C648 csb2 0 7.35654f ; **FLOATING
+C649 c2 0 10.8404f ; **FLOATING
+C650 csb1 0 7.23362f ; **FLOATING
+C651 c1 0 10.7016f ; **FLOATING
+C652 sum0.cb0 0 1.84837f ; **FLOATING
+C653 pb3 0 5.71569f ; **FLOATING
+C654 p3 0 10.7662f ; **FLOATING
+C655 pb2 0 5.64401f ; **FLOATING
+C656 p2 0 16.1464f ; **FLOATING
+C657 pb1 0 5.52632f ; **FLOATING
+C658 p1 0 21.5441f ; **FLOATING
+C659 pb0 0 5.28863f ; **FLOATING
+C660 p0 0 26.9119f ; **FLOATING

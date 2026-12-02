@@ -1,0 +1,328 @@
+$date
+	Wed Dec  2 12:32:16 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_cla4_waveform $end
+$var wire 4 ! sum [3:0] $end
+$var wire 4 " registered_sum [3:0] $end
+$var wire 1 # registered_cout $end
+$var wire 1 $ cout $end
+$var reg 4 % a [3:0] $end
+$var reg 4 & b [3:0] $end
+$var reg 1 ' cin $end
+$var reg 1 ( clk $end
+$var reg 5 ) expected_q [4:0] $end
+$var reg 5 * pending [4:0] $end
+$var reg 1 + valid $end
+$var integer 32 , registered_checked [31:0] $end
+$scope module dut $end
+$var wire 4 - a [3:0] $end
+$var wire 4 . b [3:0] $end
+$var wire 1 ' cin $end
+$var wire 4 / g [3:0] $end
+$var wire 4 0 p [3:0] $end
+$var wire 4 1 sum [3:0] $end
+$var wire 1 $ cout $end
+$var wire 5 2 c [4:0] $end
+$upscope $end
+$scope module registered_dut $end
+$var wire 4 3 a [3:0] $end
+$var wire 4 4 b [3:0] $end
+$var wire 1 ' cin $end
+$var wire 1 ( clk $end
+$var wire 4 5 sum_comb [3:0] $end
+$var wire 1 6 cout_comb $end
+$var reg 4 7 a_q [3:0] $end
+$var reg 4 8 b_q [3:0] $end
+$var reg 1 9 cin_q $end
+$var reg 1 # cout $end
+$var reg 4 : sum [3:0] $end
+$scope module core $end
+$var wire 4 ; a [3:0] $end
+$var wire 4 < b [3:0] $end
+$var wire 1 9 cin $end
+$var wire 4 = g [3:0] $end
+$var wire 4 > p [3:0] $end
+$var wire 4 ? sum [3:0] $end
+$var wire 1 6 cout $end
+$var wire 5 @ c [4:0] $end
+$upscope $end
+$upscope $end
+$scope task apply $end
+$var reg 4 A av [3:0] $end
+$var reg 4 B bv [3:0] $end
+$var reg 1 C cv $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0C
+b0 B
+b1111 A
+bx @
+bx ?
+bx >
+bx =
+bx <
+bx ;
+bx :
+x9
+bx 8
+bx 7
+x6
+bx 5
+b0 4
+b0 3
+b0 2
+b0 1
+b0 0
+b0 /
+b0 .
+b0 -
+b0 ,
+0+
+bx *
+bx )
+0(
+0'
+b0 &
+b0 %
+0$
+x#
+bx "
+b0 !
+$end
+#648
+06
+b0 5
+b0 ?
+b0 @
+b0 >
+b0 =
+09
+b0 8
+b0 <
+b0 7
+b0 ;
+b0 *
+1(
+#649
+1+
+#1296
+b1111 !
+b1111 1
+b1111 0
+b1111 %
+b1111 -
+b1111 3
+0(
+#1306
+1C
+#1944
+b1111 5
+b1111 ?
+b1111 >
+0#
+b0 "
+b0 :
+b1111 7
+b1111 ;
+b1111 *
+b0 )
+1(
+#1945
+b1 ,
+#2592
+1$
+b0 !
+b0 1
+b11111 2
+1'
+0(
+#2602
+0C
+#3240
+16
+b0 5
+b0 ?
+b11111 @
+b1111 "
+b1111 :
+19
+b10000 *
+b1111 )
+1(
+#3241
+b10 ,
+#3888
+0$
+b1111 !
+b1111 1
+b0 2
+0'
+0(
+#3898
+1C
+b101 B
+b1010 A
+#4536
+06
+b1111 5
+b1111 ?
+b0 @
+1#
+b0 "
+b0 :
+09
+b1111 *
+b10000 )
+1(
+#4537
+b11 ,
+#5184
+1$
+b0 !
+b0 1
+b11111 2
+1'
+b101 &
+b101 .
+b101 4
+b1010 %
+b1010 -
+b1010 3
+0(
+#5194
+b1111 B
+b1111 A
+#5832
+16
+b0 5
+b0 ?
+b11111 @
+0#
+b1111 "
+b1111 :
+19
+b101 8
+b101 <
+b1010 7
+b1010 ;
+b10000 *
+b1111 )
+1(
+#5833
+b100 ,
+#6480
+b1111 !
+b1111 1
+b0 0
+b1111 /
+b1111 &
+b1111 .
+b1111 4
+b1111 %
+b1111 -
+b1111 3
+0(
+#6490
+0C
+b0 B
+b0 A
+#7128
+b1111 5
+b1111 ?
+b0 >
+b1111 =
+1#
+b0 "
+b0 :
+b1111 8
+b1111 <
+b1111 7
+b1111 ;
+b11111 *
+b10000 )
+1(
+#7129
+b101 ,
+#7776
+0$
+b0 !
+b0 1
+b0 2
+b0 /
+0'
+b0 &
+b0 .
+b0 4
+b0 %
+b0 -
+b0 3
+0(
+#7786
+b1000 B
+b1000 A
+#8424
+06
+b0 5
+b0 ?
+b0 @
+b0 =
+b1111 "
+b1111 :
+09
+b0 8
+b0 <
+b0 7
+b0 ;
+b0 *
+b11111 )
+1(
+#8425
+b110 ,
+#9072
+1$
+b10000 2
+b1000 /
+b1000 &
+b1000 .
+b1000 4
+b1000 %
+b1000 -
+b1000 3
+0(
+#9720
+16
+b10000 @
+b1000 =
+0#
+b0 "
+b0 :
+b1000 8
+b1000 <
+b1000 7
+b1000 ;
+b10000 *
+b0 )
+1(
+#9721
+b111 ,
+#10368
+0(
+#11016
+1#
+b10000 )
+1(
+#11017
+b1000 ,
+#11316

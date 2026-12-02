@@ -1,0 +1,125 @@
+* Run from this folder: ngspice -b pg1_postlayout_C.cir
+* Standalone selected block, inverter on each observed output
+.include "../../Models/TSMC_180nm.txt"
+.temp 27
+VDD vdd 0 1.8
+
+M1000 b1 a1 pr1 0 CMOSN w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1001 bb1 a1 pr1 vdd CMOSP w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1002 vdd a1 gb1 vdd CMOSP w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1003 vdd a1 ab1 vdd CMOSP w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1004 vdd p1 pb1 vdd CMOSP w=8.1u l=0.18u
++  ad=7.29p pd=18u as=7.29p ps=18u
+M1005 0 pr1 p1 0 CMOSN w=8.1u l=0.18u
++  ad=7.29p pd=18u as=7.29p ps=18u
+M1006 0 gb1 g1 0 CMOSN w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1007 b1 ab1 pr1 vdd CMOSP w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1008 0 p1 pb1 0 CMOSN w=4.05u l=0.18u
++  ad=3.645p pd=9.9u as=3.645p ps=9.9u
+M1009 vdd b1 gb1 vdd CMOSP w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1010 0 b1 bb1 0 CMOSN w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1011 0 a1 ab1 0 CMOSN w=4.5u l=0.18u
++  ad=4.05p pd=10.8u as=4.05p ps=10.8u
+M1012 gn1q1 a1 gb1 0 CMOSN w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1013 vdd b1 bb1 vdd CMOSP w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1014 vdd gb1 g1 vdd CMOSP w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1015 vdd pr1 p1 vdd CMOSP w=16.2u l=0.18u
++  ad=14.58p pd=34.2u as=14.58p ps=34.2u
+M1016 bb1 ab1 pr1 0 CMOSN w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1017 0 b1 gn1q1 0 CMOSN w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+C0 ab1 bb1 0.1247f
+C1 pb1 bb1 0.00618f
+C2 a1 gn1q1 0.15165f
+C3 p1 vdd 0.37707f
+C4 p1 b1 0.03721f
+C5 vdd b1 0.68233f
+C6 ab1 a1 0.39253f
+C7 pb1 a1 0.02127f
+C8 p1 pr1 0.31978f
+C9 pr1 vdd 0.48845f
+C10 g1 p1 0.02067f
+C11 g1 vdd 0.12717f
+C12 ab1 pb1 0.01095f
+C13 0 p1 0.2519f
+C14 pr1 b1 0.03951f
+C15 g1 b1 0.03098f
+C16 p1 bb1 0.00764f
+C17 bb1 vdd 0.18583f
+C18 g1 pr1 0.03115f
+C19 0 b1 0.4246f
+C20 vdd gb1 0.37036f
+C21 bb1 b1 0.32005f
+C22 0 pr1 0.27887f
+C23 gn1q1 vdd 0.14964f
+C24 g1 0 0.03449f
+C25 gb1 b1 0.02855f
+C26 pr1 bb1 0.01888f
+C27 g1 bb1 0.09355f
+C28 gn1q1 b1 0.16951f
+C29 p1 a1 0.03154f
+C30 a1 vdd 0.64941f
+C31 g1 gb1 0.21663f
+C32 0 bb1 0.06802f
+C33 ab1 p1 0.01103f
+C34 p1 pb1 0.45475f
+C35 a1 b1 0.13481f
+C36 0 gb1 0.22614f
+C37 ab1 vdd 0.22953f
+C38 pb1 vdd 0.10579f
+C39 0 gn1q1 0.05035f
+C40 pr1 a1 0.18054f
+C41 g1 a1 0.02077f
+C42 ab1 b1 0.13372f
+C43 pb1 b1 0.01675f
+C44 gn1q1 gb1 0.08256f
+C45 ab1 pr1 0.1801f
+C46 0 a1 0.47828f
+C47 pb1 pr1 0.16011f
+C48 g1 ab1 0.01062f
+C49 g1 pb1 0.01023f
+C50 bb1 a1 0.03544f
+C51 ab1 0 0.16045f
+C52 0 pb1 0.03248f
+C53 a1 gb1 0.20054f
+C54 pb1 0 1.54807f
+C55 g1 0 1.6212f
+C56 b1 0 7.01048f
+C57 a1 0 7.53599f
+C58 p1 0 4.40496f
+C59 0 0 4.95272f
+C60 vdd 0 53.8865f
+C61 gn1q1 0 2.03409f ; **FLOATING
+C62 gb1 0 4.56997f ; **FLOATING
+C63 bb1 0 2.97126f ; **FLOATING
+C64 ab1 0 4.26947f ; **FLOATING
+C65 pr1 0 7.58208f ; **FLOATING
+Mln0 load0 p1 0 0 CMOSN W=.9u L=.18u
+Mlp0 load0 p1 vdd vdd CMOSP W=1.8u L=.18u
+Mln1 load1 pb1 0 0 CMOSN W=.9u L=.18u
+Mlp1 load1 pb1 vdd vdd CMOSP W=1.8u L=.18u
+Mln2 load2 g1 0 0 CMOSN W=.9u L=.18u
+Mlp2 load2 g1 vdd vdd CMOSP W=1.8u L=.18u
+Va1 a1 0 PWL(0n 0 0.2n 0 0.22n 0 3.2n 0 3.22n 1.8 6.2n 1.8 6.22n 0 9.2n 0 9.22n 1.8)
+Vb1 b1 0 PWL(0n 0 0.2n 0 0.22n 0 3.2n 0 3.22n 0 6.2n 0 6.22n 1.8 9.2n 1.8 9.22n 1.8)
+.control
+set filetype=binary
+set curplottitle="Harshik-Jain-2025102110-Part-I-Q3-Q5-pg1_extracted_C"
+save v(a1) v(b1) v(p1) v(pb1) v(g1)
+tran 2p 12n
+write pg1_postlayout_C.raw v(a1) v(b1) v(p1) v(pb1) v(g1)
+quit
+.endc
+.end

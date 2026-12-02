@@ -1,0 +1,40 @@
+* Run from this folder: ngspice -b pg1_schematic.cir
+* Standalone selected block, inverter on each observed output
+.include "../../Models/TSMC_180nm.txt"
+.temp 27
+VDD vdd 0 1.8
+Mai1n ab1 a1 0 0 CMOSN W=4.5u L=.18u AD=4.05p AS=4.05p PD=10.8u PS=10.8u
+Mai1p ab1 a1 vdd vdd CMOSP W=9u L=.18u AD=8.1p AS=8.1p PD=19.8u PS=19.8u
+Mbi1n bb1 b1 0 0 CMOSN W=4.5u L=.18u AD=4.05p AS=4.05p PD=10.8u PS=10.8u
+Mbi1p bb1 b1 vdd vdd CMOSP W=9u L=.18u AD=8.1p AS=8.1p PD=19.8u PS=19.8u
+Mpx10n pr1 ab1 bb1 0 CMOSN W=2.7u L=.18u AD=2.43p AS=2.43p PD=7.2u PS=7.2u
+Mpx10p pr1 a1 bb1 vdd CMOSP W=5.4u L=.18u AD=4.86p AS=4.86p PD=12.6u PS=12.6u
+Mpx11n pr1 a1 b1 0 CMOSN W=2.7u L=.18u AD=2.43p AS=2.43p PD=7.2u PS=7.2u
+Mpx11p pr1 ab1 b1 vdd CMOSP W=5.4u L=.18u AD=4.86p AS=4.86p PD=12.6u PS=12.6u
+Mpo1n p1 pr1 0 0 CMOSN W=8.1u L=.18u AD=7.29p AS=7.29p PD=18u PS=18u
+Mpo1p p1 pr1 vdd vdd CMOSP W=16.2u L=.18u AD=14.58p AS=14.58p PD=34.2u PS=34.2u
+Mpb1n pb1 p1 0 0 CMOSN W=4.05u L=.18u AD=3.645p AS=3.645p PD=9.9u PS=9.9u
+Mpb1p pb1 p1 vdd vdd CMOSP W=8.1u L=.18u AD=7.29p AS=7.29p PD=18u PS=18u
+Mgn1n0 gb1 a1 gn1q1 0 CMOSN W=1.8u L=.18u AD=1.62p AS=1.62p PD=5.4u PS=5.4u
+Mgn1p0 gb1 a1 vdd vdd CMOSP W=1.8u L=.18u AD=1.62p AS=1.62p PD=5.4u PS=5.4u
+Mgn1n1 gn1q1 b1 0 0 CMOSN W=1.8u L=.18u AD=1.62p AS=1.62p PD=5.4u PS=5.4u
+Mgn1p1 gb1 b1 vdd vdd CMOSP W=1.8u L=.18u AD=1.62p AS=1.62p PD=5.4u PS=5.4u
+Mgi1n g1 gb1 0 0 CMOSN W=4.5u L=.18u AD=4.05p AS=4.05p PD=10.8u PS=10.8u
+Mgi1p g1 gb1 vdd vdd CMOSP W=9u L=.18u AD=8.1p AS=8.1p PD=19.8u PS=19.8u
+Mln0 load0 p1 0 0 CMOSN W=.9u L=.18u
+Mlp0 load0 p1 vdd vdd CMOSP W=1.8u L=.18u
+Mln1 load1 pb1 0 0 CMOSN W=.9u L=.18u
+Mlp1 load1 pb1 vdd vdd CMOSP W=1.8u L=.18u
+Mln2 load2 g1 0 0 CMOSN W=.9u L=.18u
+Mlp2 load2 g1 vdd vdd CMOSP W=1.8u L=.18u
+Va1 a1 0 PWL(0n 0 0.2n 0 0.22n 0 3.2n 0 3.22n 1.8 6.2n 1.8 6.22n 0 9.2n 0 9.22n 1.8)
+Vb1 b1 0 PWL(0n 0 0.2n 0 0.22n 0 3.2n 0 3.22n 0 6.2n 0 6.22n 1.8 9.2n 1.8 9.22n 1.8)
+.control
+set filetype=binary
+set curplottitle="Harshik-Jain-2025102110-Part-I-Q3-Q5-pg1_schematic"
+save v(a1) v(b1) v(p1) v(pb1) v(g1)
+tran 2p 12n
+write pg1_schematic.raw v(a1) v(b1) v(p1) v(pb1) v(g1)
+quit
+.endc
+.end

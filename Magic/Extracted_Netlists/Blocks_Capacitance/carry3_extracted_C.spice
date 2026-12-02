@@ -1,0 +1,136 @@
+* NGSPICE file created from carry3.ext - technology: scmos
+
+M1000 vdd c3 csb3 vdd pfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+M1001 0 cb3 c3 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1002 fact3_2 p2 cb3 0 nfet w=4.32u l=0.18u
++  ad=3.888p pd=10.44u as=3.888p ps=10.44u
+M1003 foot3 c0 fact3_0 0 nfet w=4.32u l=0.18u
++  ad=3.888p pd=10.44u as=3.888p ps=10.44u
+M1004 vdd c3 cb3 vdd pfet w=0.27u l=0.18u
++  ad=0.4374p pd=2.88u as=0.4374p ps=2.88u
+M1005 foot3 g0 fact3_1 0 nfet w=3.24u l=0.18u
++  ad=2.916p pd=8.28u as=2.916p ps=8.28u
+M1006 vdd phi cb3 vdd pfet w=14.4u l=0.18u
++  ad=12.96p pd=30.6u as=12.96p ps=30.6u
+M1007 foot3 g1 fact3_2 0 nfet w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=1.944p ps=6.12u
+M1008 vdd cb3 c3 vdd pfet w=10.8u l=0.18u
++  ad=9.72p pd=23.4u as=9.72p ps=23.4u
+M1009 0 c3 csb3 0 nfet w=4.05u l=0.18u
++  ad=3.645p pd=9.9u as=3.645p ps=9.9u
+M1010 foot3 g2 cb3 0 nfet w=1.08u l=0.18u
++  ad=0.972p pd=3.96u as=0.972p ps=3.96u
+M1011 fact3_0 p0 fact3_1 0 nfet w=4.32u l=0.18u
++  ad=3.888p pd=10.44u as=3.888p ps=10.44u
+M1012 0 phi foot3 0 nfet w=10.8u l=0.18u
++  ad=9.72p pd=23.4u as=9.72p ps=23.4u
+M1013 fact3_1 p1 fact3_2 0 nfet w=4.32u l=0.18u
++  ad=3.888p pd=10.44u as=3.888p ps=10.44u
+C0 0 g1 0.11573f
+C1 phi c0 0.01015f
+C2 g0 fact3_1 0.16465f
+C3 phi csb3 0
+C4 csb3 vdd 0.08119f
+C5 cb3 c0 0.02047f
+C6 cb3 csb3 0.08009f
+C7 g2 c0 0.01006f
+C8 0 foot3 0.1987f
+C9 fact3_0 vdd 0.03234f
+C10 vdd fact3_2 0.03113f
+C11 p0 foot3 0.0104f
+C12 cb3 fact3_2 0.0013f
+C13 0 p2 0.11573f
+C14 vdd p1 0.01018f
+C15 p0 p2 0.01032f
+C16 0 c0 0.12503f
+C17 csb3 0 0.04271f
+C18 p0 c0 0.01006f
+C19 fact3_0 0 0.07578f
+C20 foot3 fact3_1 0.0112f
+C21 0 fact3_2 0.09918f
+C22 fact3_0 p0 0.15663f
+C23 g0 c3 0
+C24 0 p1 0.11573f
+C25 g0 g1 0.16764f
+C26 p0 p1 0.19771f
+C27 phi vdd 0.38176f
+C28 fact3_1 c0 0.0307f
+C29 phi cb3 0.07889f
+C30 cb3 vdd 0.40554f
+C31 g0 foot3 0.46596f
+C32 vdd g2 0.06537f
+C33 fact3_0 fact3_1 0.0013f
+C34 cb3 g2 0.20015f
+C35 fact3_2 fact3_1 0.0013f
+C36 g0 p2 0.01023f
+C37 fact3_1 p1 0.16707f
+C38 g0 c0 0.01006f
+C39 foot3 c3 0.01744f
+C40 phi 0 0.24509f
+C41 cb3 0 0.25115f
+C42 0 g2 0.11571f
+C43 g1 foot3 0.18433f
+C44 p0 vdd 0.01026f
+C45 p0 g2 0.03211f
+C46 g0 p1 0.01032f
+C47 g1 p2 0.01032f
+C48 c3 c0 0.05937f
+C49 csb3 c3 0.23041f
+C50 foot3 p2 0.01032f
+C51 g1 c0 0.01006f
+C52 vdd fact3_1 0.03468f
+C53 p0 0 0.11573f
+C54 foot3 c0 0.15964f
+C55 csb3 foot3 0.00964f
+C56 g1 fact3_2 0.1701f
+C57 fact3_0 foot3 0.0013f
+C58 c0 p2 0.01006f
+C59 fact3_2 foot3 0.10915f
+C60 phi g0 0.00452f
+C61 foot3 p1 0.01032f
+C62 g0 vdd 0.0284f
+C63 0 fact3_1 0.10369f
+C64 g0 cb3 0.01169f
+C65 fact3_2 p2 0.17751f
+C66 g0 g2 0.01006f
+C67 p2 p1 0.08042f
+C68 fact3_0 c0 0.12776f
+C69 p0 fact3_1 0.15983f
+C70 fact3_2 c0 0.0307f
+C71 phi c3 0.01024f
+C72 c0 p1 0.01006f
+C73 vdd c3 0.41671f
+C74 cb3 c3 0.45302f
+C75 g2 c3 0.01221f
+C76 g0 0 0.11573f
+C77 g1 vdd 0.01261f
+C78 cb3 g1 0.00462f
+C79 fact3_2 p1 0.17027f
+C80 g1 g2 0.05037f
+C81 phi foot3 0.22098f
+C82 vdd foot3 0.18119f
+C83 cb3 foot3 0.09977f
+C84 foot3 g2 0.18136f
+C85 phi p2 0.01227f
+C86 vdd p2 0.01038f
+C87 0 c3 0.25367f
+C88 cb3 p2 0.12851f
+C89 g0 0 1.25395f
+C90 g1 0 1.27297f
+C91 g2 0 1.06567f
+C92 c0 0 1.24968f
+C93 p0 0 1.97867f
+C94 p1 0 1.80924f
+C95 p2 0 2.02081f
+C96 csb3 0 1.4293f
+C97 c3 0 4.93737f
+C98 phi 0 3.7188f
+C99 0 0 5.00153f
+C100 vdd 0 26.8658f
+C101 fact3_0 0 2.3382f ; **FLOATING
+C102 fact3_1 0 3.44005f ; **FLOATING
+C103 fact3_2 0 3.61273f ; **FLOATING
+C104 foot3 0 6.67543f ; **FLOATING
+C105 cb3 0 6.79051f ; **FLOATING

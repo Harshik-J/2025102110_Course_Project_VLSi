@@ -1,0 +1,94 @@
+* NGSPICE file created from dff_cin.ext - technology: scmos
+
+M1000 d clk ffm vdd pfet w=3.6u l=0.18u
++  ad=3.24p pd=9u as=3.24p ps=9u
+M1001 vdd ffsb q vdd pfet w=28.08u l=0.18u
++  ad=25.272p pd=57.96u as=25.272p ps=57.96u
+M1002 q ffcb ffs 0 nfet w=0.45u l=0.18u
++  ad=0.4698p pd=2.88u as=0.4698p ps=2.88u
+M1003 0 ffmb ffmf 0 nfet w=1.98u l=0.18u
++  ad=1.782p pd=5.76u as=1.782p ps=5.76u
+M1004 vdd clk ffcb vdd pfet w=10.8u l=0.18u
++  ad=9.72p pd=23.4u as=9.72p ps=23.4u
+M1005 0 clk ffcb 0 nfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1006 vdd ffm ffmb vdd pfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1007 q clk ffs vdd pfet w=0.9u l=0.18u
++  ad=0.81p pd=3.6u as=0.81p ps=3.6u
+M1008 0 ffs ffsb 0 nfet w=3.6u l=0.18u
++  ad=3.24p pd=9u as=3.24p ps=9u
+M1009 d ffcb ffm 0 nfet w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.62p ps=5.4u
+M1010 ffmf ffcb ffm vdd pfet w=0.9u l=0.18u
++  ad=0.81p pd=3.6u as=0.81p ps=3.6u
+M1011 vdd ffmb ffmf vdd pfet w=4.05u l=0.18u
++  ad=3.645p pd=9.9u as=3.645p ps=9.9u
+M1012 ffmf clk ffm 0 nfet w=0.45u l=0.18u
++  ad=0.4698p pd=2.88u as=0.4698p ps=2.88u
+M1013 ffmf ffcb ffs vdd pfet w=5.4u l=0.18u
++  ad=4.86p pd=12.6u as=4.86p ps=12.6u
+M1014 0 ffsb q 0 nfet w=9u l=0.18u
++  ad=8.1p pd=19.8u as=8.1p ps=19.8u
+M1015 0 ffm ffmb 0 nfet w=0.9u l=0.18u
++  ad=0.81p pd=3.6u as=0.81p ps=3.6u
+M1016 vdd ffs ffsb vdd pfet w=7.2u l=0.18u
++  ad=6.48p pd=16.2u as=6.48p ps=16.2u
+M1017 ffmf clk ffs 0 nfet w=2.7u l=0.18u
++  ad=2.43p pd=7.2u as=2.43p ps=7.2u
+C0 ffcb ffsb 0.0203f
+C1 clk ffm 0.20455f
+C2 clk d 0.01336f
+C3 vdd ffsb 0.49336f
+C4 ffmb ffm 0.27135f
+C5 ffcb ffm 0.20747f
+C6 ffcb d 0.14057f
+C7 vdd ffm 0.39278f
+C8 0 ffmf 0.07917f
+C9 vdd d 0.07783f
+C10 0 q 0.07701f
+C11 0 ffs 0.24473f
+C12 ffmf q 0.03044f
+C13 ffs ffmf 0.0426f
+C14 0 clk 0.42435f
+C15 ffs q 0.03643f
+C16 d ffm 0.01199f
+C17 clk ffmf 0.26745f
+C18 0 ffmb 0.21012f
+C19 0 ffcb 0.25274f
+C20 clk q 0.42015f
+C21 ffs clk 0.17902f
+C22 ffmb ffmf 0.22315f
+C23 ffcb ffmf 0.04767f
+C24 ffmb q 0.0203f
+C25 ffcb q 0.15277f
+C26 vdd ffmf 0.25424f
+C27 ffs ffcb 0.21217f
+C28 0 ffsb 0.2639f
+C29 vdd q 0.20726f
+C30 ffs vdd 0.43414f
+C31 ffmb clk 0.02013f
+C32 ffcb clk 0.69704f
+C33 0 ffm 0.19542f
+C34 ffsb q 0.36231f
+C35 vdd clk 0.66048f
+C36 0 d 0.02798f
+C37 ffs ffsb 0.34243f
+C38 ffmb ffcb 0.0203f
+C39 ffmf ffm 0.01087f
+C40 ffmb vdd 0.3222f
+C41 clk ffsb 0.02013f
+C42 q ffm 0.03044f
+C43 ffcb vdd 0.4643f
+C44 d q 0.01415f
+C45 d 0 1.51368f
+C46 clk 0 7.02786f
+C47 q 0 3.7155f
+C48 0 0 4.89517f
+C49 vdd 0 52.5123f
+C50 ffm 0 5.17227f ; **FLOATING
+C51 ffmf 0 4.81735f ; **FLOATING
+C52 ffmb 0 3.59191f ; **FLOATING
+C53 ffs 0 6.21963f ; **FLOATING
+C54 ffcb 0 5.51442f ; **FLOATING
+C55 ffsb 0 6.60592f ; **FLOATING
